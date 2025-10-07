@@ -1,0 +1,685 @@
+﻿Date,Time,Round,Day,Venue,Result,GF,GA,Opponent,Poss,Captain,Formation,Opp Formation,Referee,Team
+2024-08-09,21:00,Matchweek 1,Fri,Home,W,2,1,Hatayspor,71,Fernando Muslera,4-2-3-1,4-1-4-1,Turgut Doman,Galatasaray
+2024-08-16,21:00,Matchweek 2,Fri,Away,W,2,1,Konyaspor,60,Fernando Muslera,4-2-3-1,3-4-1-2,Direnç Tonusluoğlu,Galatasaray
+2024-08-31,21:45,Matchweek 4,Sat,Away,W,5,1,Adana Demirspor,58,Fernando Muslera,4-2-3-1,4-2-3-1,Kadir Sağlam,Galatasaray
+2024-09-14,20:00,Matchweek 5,Sat,Home,W,5,0,Rizespor,56,Fernando Muslera,4-2-3-1,5-4-1,Arda Kardeşler,Galatasaray
+2024-09-17,20:00,Matchweek 3,Tue,Home,W,3,1,Gaziantep FK,63,Fernando Muslera,4-2-3-1,5-4-1,Cihan Aydın,Galatasaray
+2024-09-21,20:00,Matchweek 6,Sat,Away,W,3,1,Fenerbahçe,44,Fernando Muslera,4-2-3-1,4-2-3-1,Atilla Karaoğlan,Galatasaray
+2024-09-28,19:00,Matchweek 7,Sat,Home,D,3,3,Kasımpaşa,50,Fernando Muslera,4-4-2,4-1-4-1,Oğuzhan Çakir,Galatasaray
+2024-10-06,19:00,Matchweek 8,Sun,Home,W,1,0,Alanyaspor,55,Fernando Muslera,4-2-3-1,4-2-3-1,Mehmet Türkmen,Galatasaray
+2024-10-19,19:00,Matchweek 9,Sat,Away,W,3,0,Antalyaspor,51,Fernando Muslera,4-2-3-1,4-2-3-1,Ali Şansalan,Galatasaray
+2024-10-28,20:00,Matchweek 10,Mon,Home,W,2,1,Beşiktaş,39,Fernando Muslera,4-2-2-2,4-2-3-1,Arda Kardeşler,Galatasaray
+2024-11-10,16:00,Matchweek 12,Sun,Home,W,3,2,Samsunspor,59,Fernando Muslera,4-2-3-1,4-2-3-1,Halil Umut Meler,Galatasaray
+2024-11-23,19:00,Matchweek 13,Sat,Away,W,1,0,BB Bodrumspor,67,Fernando Muslera,3-4-1-2,4-1-4-1,Muhammetali Metoğlu,Galatasaray
+2024-12-01,19:00,Matchweek 14,Sun,Home,D,2,2,Eyüpspor,66,Fernando Muslera,3-4-1-2,4-1-4-1,Oğuzhan Çakir,Galatasaray
+2024-12-08,16:00,Matchweek 15,Sun,Away,W,3,2,Sivasspor,51,Fernando Muslera,4-2-3-1,5-4-1,Turgut Doman,Galatasaray
+2024-12-16,21:00,Matchweek 16,Mon,Home,W,4,3,Trabzonspor,58,Fernando Muslera,4-2-3-1,4-2-3-1,Kadir Sağlam,Galatasaray
+2024-12-22,16:00,Matchweek 17,Sun,Away,W,5,1,Kayserispor,50,Fernando Muslera,4-2-3-1,4-2-3-1,Mehmet Türkmen,Galatasaray
+2025-01-04,19:00,Matchweek 18,Sat,Home,W,2,1,Göztepe,59,Fernando Muslera,4-2-3-1,3-4-1-2,Alper Akarsu,Galatasaray
+2025-01-12,19:00,Matchweek 19,Sun,Away,W,2,1,Başakşehir,48,Fernando Muslera,4-2-3-1,3-1-4-2,Atilla Karaoğlan,Galatasaray
+2025-01-17,20:00,Matchweek 20,Fri,Away,D,1,1,Hatayspor,61,Fernando Muslera,4-2-3-1,4-3-3,Cihan Aydın,Galatasaray
+2025-01-25,19:00,Matchweek 21,Sat,Home,W,1,0,Konyaspor,58,Fernando Muslera,4-2-3-1,4-1-4-1,Halil Umut Meler,Galatasaray
+2025-02-03,20:00,Matchweek 22,Mon,Away,W,1,0,Gaziantep FK,52,Fernando Muslera,3-4-1-2,3-1-4-2,Kadir Sağlam,Galatasaray
+2025-02-09,19:00,Matchweek 23,Sun,Home,W,3,0,Adana Demirspor,66,Kaan Ayhan,3-4-1-2,4-2-3-1,Oğuzhan Çakir,Galatasaray
+2025-02-17,20:00,Matchweek 24,Mon,Away,W,2,1,Rizespor,54,Fernando Muslera,3-4-1-2,4-2-3-1,Zorbay Küçük,Galatasaray
+2025-02-24,20:00,Matchweek 25,Mon,Home,D,0,0,Fenerbahçe,60,Fernando Muslera,4-2-3-1,3-4-1-2,Slavko Vinčič,Galatasaray
+2025-03-02,16:00,Matchweek 26,Sun,Away,D,3,3,Kasımpaşa,53,Fernando Muslera,4-2-3-1,4-1-4-1,Cihan Aydın,Galatasaray
+2025-03-09,20:30,Matchweek 27,Sun,Away,W,2,1,Alanyaspor,65,Fernando Muslera,4-2-3-1,5-3-2,Yasin Kol,Galatasaray
+2025-03-14,20:30,Matchweek 28,Fri,Home,W,4,0,Antalyaspor,61,Fernando Muslera,4-2-3-1,5-4-1,Ozan Ergün,Galatasaray
+2025-03-29,20:30,Matchweek 29,Sat,Away,L,1,2,Beşiktaş,47,Fernando Muslera,4-2-3-1,4-2-3-1,Yasin Kol,Galatasaray
+2025-04-11,20:00,Matchweek 31,Fri,Away,W,2,0,Samsunspor,64,Abdülkerim Bardakcı,4-2-3-1,4-1-4-1,Ozan Ergün,Galatasaray
+2025-04-18,20:00,Matchweek 32,Fri,Home,W,2,0,BB Bodrumspor,71,Fernando Muslera,4-2-3-1,5-3-2,Mehmet Türkmen,Galatasaray
+2025-04-27,19:00,Matchweek 33,Sun,Away,W,5,1,Eyüpspor,50,Fernando Muslera,4-2-3-1,4-1-4-1,Çağdaş Altay,Galatasaray
+2025-05-03,19:00,Matchweek 34,Sat,Home,W,4,1,Sivasspor,72,Fernando Muslera,4-4-1-1,4-5-1,Ozan Ergün,Galatasaray
+2025-05-10,19:00,Matchweek 35,Sat,Away,W,2,0,Trabzonspor,58,Fernando Muslera,4-2-3-1,4-2-3-1,Atilla Karaoğlan,Galatasaray
+2025-05-18,19:00,Matchweek 36,Sun,Home,W,3,0,Kayserispor,59,Fernando Muslera,4-2-3-1,4-2-3-1,Ali Şansalan,Galatasaray
+2025-05-24,19:00,Matchweek 37,Sat,Away,W,2,0,Göztepe,64,Dries Mertens,4-3-3,3-4-1-2,Batuhan Kolak,Galatasaray
+2025-05-30,20:00,Matchweek 38,Fri,Home,W,2,0,Başakşehir,59,Fernando Muslera,4-2-3-1,3-1-4-2,Abdullah Taşkınsoy,Galatasaray
+2024-08-09,21:00,Matchweek 1,Fri,Away,L,1,2,Galatasaray,29,Kamil Çörekçi,4-1-4-1,4-2-3-1,Turgut Doman,Hatayspor
+2024-08-19,21:00,Matchweek 2,Mon,Home,D,1,1,Kasımpaşa,38,Kamil Çörekçi,4-1-4-1,4-1-4-1,Oğuzhan Çakir,Hatayspor
+2024-08-25,21:45,Matchweek 3,Sun,Away,L,2,3,Antalyaspor,37,Kamil Çörekçi,4-1-4-1,3-4-3,Atilla Karaoğlan,Hatayspor
+2024-09-01,21:45,Matchweek 4,Sun,Home,L,0,3,Samsunspor,54,Kamil Çörekçi,4-5-1,4-1-4-1,Cihan Aydın,Hatayspor
+2024-09-15,20:00,Matchweek 5,Sun,Away,D,0,0,Alanyaspor,43,Kamil Çörekçi,4-1-4-1,4-2-3-1,Ozan Ergün,Hatayspor
+2024-09-20,20:00,Matchweek 6,Fri,Home,L,0,1,BB Bodrumspor,66,Kamil Çörekçi,4-1-4-1,4-2-3-1,Umit Öztürk,Hatayspor
+2024-10-05,19:00,Matchweek 8,Sat,Home,D,1,1,Trabzonspor,38,Kamil Çörekçi,4-2-3-1,4-1-4-1,Kadir Sağlam,Hatayspor
+2024-10-20,13:30,Matchweek 9,Sun,Away,L,2,3,Sivasspor,58,Kamil Çörekçi,4-1-4-1,4-2-3-1,Mehmet Türkmen,Hatayspor
+2024-10-26,13:30,Matchweek 10,Sat,Home,L,0,1,Kayserispor,54,Erce Kardeşler,4-1-4-1,5-3-2,Zorbay Küçük,Hatayspor
+2024-11-03,16:00,Matchweek 11,Sun,Away,L,0,2,Eyüpspor,47,Erce Kardeşler,4-2-3-1,4-1-4-1,Yasin Kol,Hatayspor
+2024-11-09,16:00,Matchweek 12,Sat,Home,W,3,1,Gaziantep FK,42,Kamil Çörekçi,4-2-3-1,3-1-4-2,Cihan Aydın,Hatayspor
+2024-11-24,16:00,Matchweek 13,Sun,Away,D,1,1,Konyaspor,56,Erce Kardeşler,4-2-3-1,4-1-4-1,Oğuzhan Çakir,Hatayspor
+2024-12-02,20:00,Matchweek 14,Mon,Home,D,1,1,Beşiktaş,44,Kamil Çörekçi,4-2-3-1,4-2-3-1,Kadir Sağlam,Hatayspor
+2024-12-08,19:00,Matchweek 15,Sun,Away,L,0,3,Başakşehir,49,Erce Kardeşler,4-2-3-1,4-1-4-1,Emre Kargın,Hatayspor
+2024-12-15,13:30,Matchweek 16,Sun,Home,D,1,1,Göztepe,63,Kamil Çörekçi,4-2-3-1,3-4-1-2,Atilla Karaoğlan,Hatayspor
+2024-12-23,20:00,Matchweek 17,Mon,Home,L,1,3,Adana Demirspor,51,Kamil Çörekçi,4-1-4-1,3-4-3,Direnç Tonusluoğlu,Hatayspor
+2025-01-05,19:00,Matchweek 18,Sun,Away,L,1,2,Fenerbahçe,38,Kamil Çörekçi,4-2-3-1,3-4-1-2,Oğuzhan Çakir,Hatayspor
+2025-01-11,16:00,Matchweek 19,Sat,Home,L,1,2,Rizespor,44,Kamil Çörekçi,4-2-3-1,4-2-3-1,Erkan Özdamar,Hatayspor
+2025-01-17,20:00,Matchweek 20,Fri,Home,D,1,1,Galatasaray,39,Kamil Çörekçi,4-3-3,4-2-3-1,Cihan Aydın,Hatayspor
+2025-01-27,20:00,Matchweek 21,Mon,Away,L,4,5,Kasımpaşa,31,Erce Kardeşler,4-3-3,4-1-4-1,Muhammetali Metoğlu,Hatayspor
+2025-02-01,13:30,Matchweek 22,Sat,Home,L,2,3,Antalyaspor,56,Recep Yılmaz,4-1-4-1,4-4-2,Direnç Tonusluoğlu,Hatayspor
+2025-02-07,20:00,Matchweek 23,Fri,Away,L,0,2,Samsunspor,54,Recep Yılmaz,4-3-3,4-2-3-1,Alper Akarsu,Hatayspor
+2025-02-16,13:30,Matchweek 24,Sun,Home,W,1,0,Alanyaspor,43,Recep Yılmaz,4-2-3-1,4-2-3-1,Adnan Deniz Kayatepe,Hatayspor
+2025-02-21,20:00,Matchweek 25,Fri,Away,L,0,1,BB Bodrumspor,54,Abdülkadir Parmak,4-2-3-1,4-2-3-1,Ali Şansalan,Hatayspor
+2025-03-08,20:30,Matchweek 27,Sat,Away,W,2,1,Trabzonspor,39,Abdülkadir Parmak,4-2-3-1,4-2-3-1,Alper Akarsu,Hatayspor
+2025-03-16,16:00,Matchweek 28,Sun,Home,W,3,2,Sivasspor,52,Kerim Alıcı,4-2-3-1,4-2-3-1,Çağdaş Altay,Hatayspor
+2025-03-28,16:00,Matchweek 29,Fri,Away,L,0,5,Kayserispor,56,Kerim Alıcı,4-2-3-1,4-2-3-1,Batuhan Kolak,Hatayspor
+2025-04-06,16:00,Matchweek 30,Sun,Home,L,0,1,Eyüpspor,40,Kerim Alıcı,4-2-3-1,4-1-4-1,Burak Pakkan,Hatayspor
+2025-04-13,16:00,Matchweek 31,Sun,Away,L,1,2,Gaziantep FK,45,Recep Yılmaz,4-2-3-1,4-2-3-1,Ali Şansalan,Hatayspor
+2025-04-18,20:00,Matchweek 32,Fri,Home,L,2,3,Konyaspor,53,Kamil Çörekçi,4-2-3-1,3-4-3,Halil Umut Meler,Hatayspor
+2025-04-25,20:00,Matchweek 33,Fri,Away,L,1,5,Beşiktaş,48,Kamil Çörekçi,4-2-3-1,4-2-3-1,Adnan Deniz Kayatepe,Hatayspor
+2025-05-03,19:00,Matchweek 34,Sat,Home,L,2,4,Başakşehir,46,Kamil Çörekçi,4-2-3-1,4-1-4-1,Ali Yılmaz,Hatayspor
+2025-05-11,19:00,Matchweek 35,Sun,Away,D,1,1,Göztepe,37,Kamil Çörekçi,5-3-2,3-4-1-2,Abdullah Taşkınsoy,Hatayspor
+2025-05-17,19:00,Matchweek 36,Sat,Away,W,5,0,Adana Demirspor,60,Kamil Çörekçi,4-3-3,4-4-2,Ömer Faruk Turtay,Hatayspor
+2025-05-26,20:00,Matchweek 37,Mon,Home,W,4,2,Fenerbahçe,53,Kamil Çörekçi,5-3-2,3-1-4-2,Yiğit Arslan,Hatayspor
+2025-05-31,16:00,Matchweek 38,Sat,Away,L,2,5,Rizespor,50,Kerim Alıcı,4-5-1,4-2-3-1,Alper Akarsu,Hatayspor
+2024-08-10,19:15,Matchweek 1,Sat,Away,W,3,2,Kasımpaşa,40,Guilherme Sityá,4-2-3-1,4-1-4-1,Muhammetali Metoğlu,Konyaspor
+2024-08-16,21:00,Matchweek 2,Fri,Home,L,1,2,Galatasaray,41,Guilherme Sityá,3-4-1-2,4-2-3-1,Direnç Tonusluoğlu,Konyaspor
+2024-08-24,21:45,Matchweek 3,Sat,Away,L,1,3,BB Bodrumspor,63,Guilherme Sityá,4-2-3-1,4-1-4-1,Çağdaş Altay,Konyaspor
+2024-08-31,19:15,Matchweek 4,Sat,Home,D,0,0,Kayserispor,48,Guilherme Sityá,4-2-3-1,4-2-3-1,Emre Kargın,Konyaspor
+2024-09-14,17:00,Matchweek 5,Sat,Away,W,1,0,Samsunspor,33,Guilherme Sityá,4-2-3-1,4-1-4-1,Oğuzhan Çakir,Konyaspor
+2024-09-21,17:00,Matchweek 6,Sat,Home,D,0,0,Sivasspor,55,Guilherme Sityá,4-2-3-1,4-2-3-1,Yasin Kol,Konyaspor
+2024-09-29,16:00,Matchweek 7,Sun,Away,L,2,3,Trabzonspor,34,Guilherme Sityá,4-2-3-1,4-1-4-1,Halil Umut Meler,Konyaspor
+2024-10-06,13:30,Matchweek 8,Sun,Home,W,2,1,Eyüpspor,29,Guilherme Sityá,4-4-2,4-2-3-1,Erkan Özdamar,Konyaspor
+2024-10-20,16:00,Matchweek 9,Sun,Away,L,0,2,Beşiktaş,44,Guilherme Sityá,4-2-3-1,4-2-3-1,Kadir Sağlam,Konyaspor
+2024-10-27,13:30,Matchweek 10,Sun,Away,L,1,3,Gaziantep FK,46,Guilherme Sityá,4-2-3-1,3-1-4-2,Burak Pakkan,Konyaspor
+2024-11-03,13:30,Matchweek 11,Sun,Home,W,3,2,Başakşehir,39,Guilherme Sityá,4-2-3-1,4-3-3,Emre Kargın,Konyaspor
+2024-11-10,13:30,Matchweek 12,Sun,Away,L,0,2,Göztepe,50,Guilherme Sityá,4-2-3-1,3-4-1-2,Muhammetali Metoğlu,Konyaspor
+2024-11-24,16:00,Matchweek 13,Sun,Home,D,1,1,Hatayspor,44,Guilherme Sityá,4-1-4-1,4-2-3-1,Oğuzhan Çakir,Konyaspor
+2024-11-30,16:00,Matchweek 14,Sat,Away,W,1,0,Adana Demirspor,54,Guilherme Sityá,4-1-4-1,4-2-3-1,Atilla Karaoğlan,Konyaspor
+2024-12-07,13:30,Matchweek 15,Sat,Home,D,1,1,Antalyaspor,40,Guilherme Sityá,4-1-4-1,4-1-4-1,Halil Umut Meler,Konyaspor
+2024-12-14,16:00,Matchweek 16,Sat,Away,D,1,1,Rizespor,38,Guilherme Sityá,4-1-4-1,4-2-3-1,Alper Akarsu,Konyaspor
+2025-01-03,20:00,Matchweek 18,Fri,Away,L,1,2,Alanyaspor,52,Guilherme Sityá,4-1-4-1,4-2-3-1,Zorbay Küçük,Konyaspor
+2025-01-13,20:00,Matchweek 19,Mon,Home,L,2,3,Fenerbahçe,55,Guilherme Sityá,4-1-4-1,3-4-1-2,Direnç Tonusluoğlu,Konyaspor
+2025-01-19,16:00,Matchweek 20,Sun,Home,D,3,3,Kasımpaşa,50,Guilherme Sityá,4-1-4-1,4-1-4-1,Burak Pakkan,Konyaspor
+2025-01-25,19:00,Matchweek 21,Sat,Away,L,0,1,Galatasaray,42,Guilherme Sityá,4-1-4-1,4-2-3-1,Halil Umut Meler,Konyaspor
+2025-01-31,20:00,Matchweek 22,Fri,Home,W,3,1,BB Bodrumspor,43,Guilherme Sityá,4-1-4-1,4-2-3-1,Umit Öztürk,Konyaspor
+2025-02-08,16:00,Matchweek 23,Sat,Away,L,2,3,Kayserispor,58,Guilherme Sityá,4-2-3-1,4-2-3-1,Çağdaş Altay,Konyaspor
+2025-02-16,16:00,Matchweek 24,Sun,Home,L,0,1,Samsunspor,55,Guilherme Sityá,4-1-4-1,4-2-3-1,Yasin Kol,Konyaspor
+2025-02-22,13:30,Matchweek 25,Sat,Away,D,1,1,Sivasspor,46,Guilherme Sityá,4-1-4-1,4-2-3-1,Zorbay Küçük,Konyaspor
+2025-03-03,16:00,Matchweek 26,Mon,Home,W,1,0,Trabzonspor,38,Guilherme Sityá,4-1-4-1,4-2-3-1,Ozan Ergün,Konyaspor
+2025-03-09,16:00,Matchweek 27,Sun,Away,L,1,2,Eyüpspor,52,Guilherme Sityá,4-1-4-1,4-1-4-1,Atilla Karaoğlan,Konyaspor
+2025-03-15,20:30,Matchweek 28,Sat,Home,W,1,0,Beşiktaş,34,Guilherme Sityá,3-4-3,4-2-3-1,Ali Şansalan,Konyaspor
+2025-03-28,20:30,Matchweek 29,Fri,Home,W,1,0,Gaziantep FK,52,Guilherme Sityá,4-1-4-1,3-4-3,Oğuzhan Çakir,Konyaspor
+2025-04-05,16:00,Matchweek 30,Sat,Away,L,0,1,Başakşehir,41,Guilherme Sityá,4-2-3-1,4-3-3,Çağdaş Altay,Konyaspor
+2025-04-12,16:00,Matchweek 31,Sat,Home,W,1,0,Göztepe,41,Adil Demirbağ,3-3-3-1,3-4-1-2,Umit Öztürk,Konyaspor
+2025-04-18,20:00,Matchweek 32,Fri,Away,W,3,2,Hatayspor,47,Adil Demirbağ,3-4-3,4-2-3-1,Halil Umut Meler,Konyaspor
+2025-04-27,16:00,Matchweek 33,Sun,Home,W,3,1,Adana Demirspor,59,Guilherme Sityá,4-1-4-1,5-3-2,Arda Kardeşler,Konyaspor
+2025-05-02,20:00,Matchweek 34,Fri,Away,L,0,1,Antalyaspor,51,Guilherme Sityá,4-1-4-1,4-2-3-1,Cihan Aydın,Konyaspor
+2025-05-10,16:00,Matchweek 35,Sat,Home,W,2,1,Rizespor,40,Guilherme Sityá,4-3-3,4-2-3-1,Ozan Ergün,Konyaspor
+2025-05-25,19:00,Matchweek 37,Sun,Home,L,1,2,Alanyaspor,53,Guilherme Sityá,3-4-3,3-4-3,Atilla Karaoğlan,Konyaspor
+2025-05-31,16:00,Matchweek 38,Sat,Away,L,1,2,Fenerbahçe,39,Guilherme Sityá,3-4-3,4-2-3-1,Oğuzhan Çakir,Konyaspor
+2024-08-10,21:45,Matchweek 1,Sat,Away,L,0,1,Fenerbahçe,47,Semih Güler,5-4-1,4-2-3-1,Atilla Karaoğlan,Adana
+2024-08-17,21:45,Matchweek 2,Sat,Home,L,1,2,Rizespor,53,Semih Güler,4-2-3-1,4-2-3-1,Cihan Aydın,Adana
+2024-08-25,19:15,Matchweek 3,Sun,Away,D,2,2,Kasımpaşa,47,Semih Güler,4-2-3-1,4-1-4-1,Abdullah Taşkınsoy,Adana
+2024-08-31,21:45,Matchweek 4,Sat,Home,L,1,5,Galatasaray,42,Semih Güler,4-2-3-1,4-2-3-1,Kadir Sağlam,Adana
+2024-09-16,20:00,Matchweek 5,Mon,Away,L,1,2,Antalyaspor,50,Semih Güler,4-2-3-1,4-2-3-1,Yasin Kol,Adana
+2024-09-22,20:00,Matchweek 6,Sun,Home,L,0,2,Alanyaspor,54,Semih Güler,4-2-3-1,4-2-3-1,Emre Kargın,Adana
+2024-09-29,19:00,Matchweek 7,Sun,Away,L,1,3,BB Bodrumspor,53,Semih Güler,4-2-3-1,4-2-3-1,Turgut Doman,Adana
+2024-10-06,16:00,Matchweek 8,Sun,Home,L,1,3,Samsunspor,44,Semih Güler,4-2-3-1,4-3-3,Alper Akarsu,Adana
+2024-10-25,20:00,Matchweek 10,Fri,Home,L,2,4,Sivasspor,56,Semih Güler,4-2-3-1,4-5-1,Atilla Karaoğlan,Adana
+2024-11-02,16:00,Matchweek 11,Sat,Away,D,0,0,Kayserispor,41,Semih Güler,4-1-4-1,3-4-3,Muhammetali Metoğlu,Adana
+2024-11-09,19:00,Matchweek 12,Sat,Home,L,0,1,Eyüpspor,44,Semih Güler,4-2-3-1,4-2-3-1,Direnç Tonusluoğlu,Adana
+2024-11-25,20:00,Matchweek 13,Mon,Away,L,0,5,Trabzonspor,40,Semih Güler,4-2-3-1,4-2-3-1,Mehmet Türkmen,Adana
+2024-11-30,16:00,Matchweek 14,Sat,Home,L,0,1,Konyaspor,46,Semih Güler,4-2-3-1,4-1-4-1,Atilla Karaoğlan,Adana
+2024-12-07,16:00,Matchweek 15,Sat,Away,L,1,3,Göztepe,54,Yusuf Sari,4-2-3-1,3-4-1-2,Ali Şansalan,Adana
+2024-12-16,19:00,Matchweek 16,Mon,Home,W,2,1,Beşiktaş,35,Yusuf Sari,4-2-3-1,4-2-3-1,Oğuzhan Çakir,Adana
+2024-12-23,20:00,Matchweek 17,Mon,Away,W,3,1,Hatayspor,49,Semih Güler,3-4-3,4-1-4-1,Direnç Tonusluoğlu,Adana
+2025-01-04,13:30,Matchweek 18,Sat,Home,L,0,1,Başakşehir,40,Semih Güler,5-4-1,4-1-4-1,Erkan Özdamar,Adana
+2025-01-12,19:00,Matchweek 19,Sun,Away,L,0,1,Gaziantep FK,49,Semih Güler,5-4-1,4-3-3,Ozan Ergün,Adana
+2025-01-19,19:00,Matchweek 20,Sun,Home,L,0,4,Fenerbahçe,41,Semih Güler,5-4-1,3-1-4-2,Halil Umut Meler,Adana
+2025-01-26,13:30,Matchweek 21,Sun,Away,L,2,3,Rizespor,43,Semih Güler,5-4-1,4-2-3-1,Çağdaş Altay,Adana
+2025-02-02,13:30,Matchweek 22,Sun,Home,L,3,5,Kasımpaşa,40,Semih Güler,4-2-3-1,4-2-3-1,Yasin Kol,Adana
+2025-02-09,19:00,Matchweek 23,Sun,Away,L,0,3,Galatasaray,34,Semih Güler,4-2-3-1,3-4-1-2,Oğuzhan Çakir,Adana
+2025-02-14,20:00,Matchweek 24,Fri,Home,D,1,1,Antalyaspor,39,Nabil Alioui,4-2-3-1,4-3-3,Kadir Sağlam,Adana
+2025-02-23,16:00,Matchweek 25,Sun,Away,L,2,3,Alanyaspor,35,Nabil Alioui,4-2-3-1,4-2-3-1,Ozan Ergün,Adana
+2025-03-01,16:00,Matchweek 26,Sat,Home,D,0,0,BB Bodrumspor,50,İzzet Çelik,4-2-3-1,4-2-3-1,Çağdaş Altay,Adana
+2025-03-09,16:00,Matchweek 27,Sun,Away,L,2,3,Samsunspor,39,İzzet Çelik,5-3-2,4-3-3,Arda Kardeşler,Adana
+2025-03-29,13:30,Matchweek 29,Sat,Away,L,1,5,Sivasspor,56,İzzet Çelik,4-2-3-1,4-3-3,Ozan Ergün,Adana
+2025-04-04,20:00,Matchweek 30,Fri,Home,L,0,2,Kayserispor,46,Nabil Alioui,5-3-2,4-2-3-1,Direnç Tonusluoğlu,Adana
+2025-04-14,20:00,Matchweek 31,Mon,Away,L,0,6,Eyüpspor,41,İzzet Çelik,4-2-3-1,4-1-4-1,Alper Akarsu,Adana
+2025-04-19,16:00,Matchweek 32,Sat,Home,L,0,1,Trabzonspor,37,İzzet Çelik,5-3-2,4-2-3-1,Abdullah Taşkınsoy,Adana
+2025-04-27,16:00,Matchweek 33,Sun,Away,L,1,3,Konyaspor,41,Burhan Ersoy,5-3-2,4-1-4-1,Arda Kardeşler,Adana
+2025-05-04,19:00,Matchweek 34,Sun,Home,L,1,2,Göztepe,55,İzzet Çelik,5-3-2,3-4-1-2,Batuhan Kolak,Adana
+2025-05-11,19:00,Matchweek 35,Sun,Away,L,1,4,Beşiktaş,37,Tayfun Aydoğan,5-3-2,4-2-3-1,Çağdaş Altay,Adana
+2025-05-17,19:00,Matchweek 36,Sat,Home,L,0,5,Hatayspor,40,Nabil Alioui,4-4-2,4-3-3,Ömer Faruk Turtay,Adana
+2025-05-25,19:00,Matchweek 37,Sun,Away,W,3,2,Başakşehir,28,Tayfun Aydoğan,5-3-2,4-2-3-1,Gürcan Hasova,Adana
+2025-05-31,19:00,Matchweek 38,Sat,Home,D,2,2,Gaziantep FK,46,Tayfun Aydoğan,4-1-4-1,4-2-3-1,Alpaslan Şen,Adana
+2024-08-12,21:00,Matchweek 1,Mon,Home,D,1,1,Başakşehir,59,Gökhan Akkan,4-2-3-1,4-2-3-1,Direnç Tonusluoğlu,Rizespor
+2024-08-17,21:45,Matchweek 2,Sat,Away,W,2,1,Adana Demirspor,47,Gökhan Akkan,4-2-3-1,4-2-3-1,Cihan Aydın,Rizespor
+2024-08-25,21:45,Matchweek 3,Sun,Home,L,0,5,Fenerbahçe,48,Gökhan Akkan,4-2-3-1,4-2-3-1,Turgut Doman,Rizespor
+2024-08-31,19:15,Matchweek 4,Sat,Home,L,0,1,Kasımpaşa,62,Gökhan Akkan,4-2-3-1,4-2-3-1,Ali Şansalan,Rizespor
+2024-09-14,20:00,Matchweek 5,Sat,Away,L,0,5,Galatasaray,44,Casper Højer Nielsen,5-4-1,4-2-3-1,Arda Kardeşler,Rizespor
+2024-09-22,17:00,Matchweek 6,Sun,Home,L,0,1,Samsunspor,64,Casper Højer Nielsen,4-2-3-1,4-2-3-1,Kadir Sağlam,Rizespor
+2024-09-28,19:00,Matchweek 7,Sat,Away,L,0,1,Alanyaspor,56,Casper Højer Nielsen,4-2-3-1,4-2-3-1,Abdullah Taşkınsoy,Rizespor
+2024-10-04,20:00,Matchweek 8,Fri,Home,W,2,1,Antalyaspor,33,Halil Pehlivan,4-2-3-1,4-2-3-1,Burak Pakkan,Rizespor
+2024-10-21,20:00,Matchweek 9,Mon,Away,W,1,0,BB Bodrumspor,60,Halil Pehlivan,4-2-3-1,4-1-4-1,Oğuzhan Çakir,Rizespor
+2024-11-02,13:30,Matchweek 11,Sat,Away,L,1,2,Sivasspor,61,Halil Pehlivan,4-2-3-1,4-1-4-1,Cihan Aydın,Rizespor
+2024-11-09,19:00,Matchweek 12,Sat,Home,W,3,1,Trabzonspor,51,Mithat Pala,4-2-3-1,4-2-3-1,Zorbay Küçük,Rizespor
+2024-11-23,13:30,Matchweek 13,Sat,Away,W,2,1,Eyüpspor,53,Mithat Pala,4-2-3-1,4-2-3-1,Ali Şansalan,Rizespor
+2024-12-01,16:00,Matchweek 14,Sun,Home,W,3,0,Kayserispor,55,Mithat Pala,4-2-3-1,5-3-2,Emre Kargın,Rizespor
+2024-12-09,20:00,Matchweek 15,Mon,Away,L,0,1,Gaziantep FK,67,Mithat Pala,4-2-3-1,4-2-3-1,Direnç Tonusluoğlu,Rizespor
+2024-12-14,16:00,Matchweek 16,Sat,Home,D,1,1,Konyaspor,63,Mithat Pala,4-2-3-1,4-1-4-1,Alper Akarsu,Rizespor
+2024-12-22,16:00,Matchweek 17,Sun,Away,L,0,3,Göztepe,62,Mithat Pala,4-2-3-1,3-4-1-2,Zorbay Küçük,Rizespor
+2025-01-03,20:00,Matchweek 18,Fri,Home,D,1,1,Beşiktaş,47,Tarık Çetin,4-2-3-1,4-2-3-1,Ozan Ergün,Rizespor
+2025-01-11,16:00,Matchweek 19,Sat,Away,W,2,1,Hatayspor,56,Mithat Pala,4-2-3-1,4-2-3-1,Erkan Özdamar,Rizespor
+2025-01-18,13:30,Matchweek 20,Sat,Away,L,0,2,Başakşehir,57,Mithat Pala,4-2-3-1,3-1-4-2,Oğuzhan Çakir,Rizespor
+2025-01-26,13:30,Matchweek 21,Sun,Home,W,3,2,Adana Demirspor,57,Casper Højer Nielsen,4-2-3-1,5-4-1,Çağdaş Altay,Rizespor
+2025-02-02,19:00,Matchweek 22,Sun,Away,L,2,3,Fenerbahçe,33,Casper Højer Nielsen,4-2-3-1,3-4-1-2,Burak Pakkan,Rizespor
+2025-02-09,13:30,Matchweek 23,Sun,Away,L,2,3,Kasımpaşa,46,Casper Højer Nielsen,4-2-3-1,4-1-4-1,Ozan Ergün,Rizespor
+2025-02-17,20:00,Matchweek 24,Mon,Home,L,1,2,Galatasaray,46,Casper Højer Nielsen,4-2-3-1,3-4-1-2,Zorbay Küçük,Rizespor
+2025-02-22,19:00,Matchweek 25,Sat,Away,W,3,2,Samsunspor,53,Casper Højer Nielsen,4-2-3-1,4-2-3-1,Halil Umut Meler,Rizespor
+2025-03-02,13:30,Matchweek 26,Sun,Home,W,3,1,Alanyaspor,52,Casper Højer Nielsen,4-2-3-1,4-2-3-1,Ali Şansalan,Rizespor
+2025-03-08,16:00,Matchweek 27,Sat,Away,L,1,2,Antalyaspor,42,Casper Højer Nielsen,4-2-3-1,4-2-3-1,Cihan Aydın,Rizespor
+2025-03-16,13:30,Matchweek 28,Sun,Home,L,0,2,BB Bodrumspor,60,Casper Højer Nielsen,4-2-3-1,4-3-1-2,Kadir Sağlam,Rizespor
+2025-04-05,13:30,Matchweek 30,Sat,Home,D,1,1,Sivasspor,48,Casper Højer Nielsen,3-4-1-2,4-1-4-1,Oğuzhan Çakir,Rizespor
+2025-04-13,19:00,Matchweek 31,Sun,Away,L,0,2,Trabzonspor,31,Casper Højer Nielsen,4-2-3-1,4-2-3-1,Çağdaş Altay,Rizespor
+2025-04-20,16:00,Matchweek 32,Sun,Home,W,1,0,Eyüpspor,36,Casper Højer Nielsen,4-2-3-1,4-1-4-1,Umit Öztürk,Rizespor
+2025-04-27,19:00,Matchweek 33,Sun,Away,L,0,1,Kayserispor,52,Casper Højer Nielsen,4-4-2,4-2-3-1,Atilla Karaoğlan,Rizespor
+2025-05-03,16:00,Matchweek 34,Sat,Home,W,2,0,Gaziantep FK,44,Casper Højer Nielsen,4-2-3-1,4-2-3-1,Mehmet Türkmen,Rizespor
+2025-05-10,16:00,Matchweek 35,Sat,Away,L,1,2,Konyaspor,60,Casper Højer Nielsen,4-2-3-1,4-3-3,Ozan Ergün,Rizespor
+2025-05-18,19:00,Matchweek 36,Sun,Home,W,6,3,Göztepe,43,Casper Højer Nielsen,4-2-3-1,3-4-1-2,Oğuzhan Çakir,Rizespor
+2025-05-25,19:00,Matchweek 37,Sun,Away,W,2,1,Beşiktaş,42,Casper Højer Nielsen,4-2-3-1,4-2-3-1,Halil Umut Meler,Rizespor
+2025-05-31,16:00,Matchweek 38,Sat,Home,W,5,2,Hatayspor,50,Casper Højer Nielsen,4-2-3-1,4-5-1,Alper Akarsu,Rizespor
+2024-08-12,21:00,Matchweek 1,Mon,Away,W,1,0,BB Bodrumspor,38,Alexandru Maxim,4-3-3,4-2-3-1,Mehmet Türkmen,Gaziantep
+2024-08-18,21:45,Matchweek 2,Sun,Home,L,0,1,Samsunspor,48,Alexandru Maxim,4-2-3-1,4-1-4-1,Emre Kargın,Gaziantep
+2024-09-14,17:00,Matchweek 5,Sat,Away,L,2,3,Sivasspor,53,Alexandru Maxim,4-1-4-1,4-2-3-1,Muhammetali Metoğlu,Gaziantep
+2024-09-17,20:00,Matchweek 3,Tue,Away,L,1,3,Galatasaray,37,Alexandru Maxim,5-4-1,4-2-3-1,Cihan Aydın,Gaziantep
+2024-09-23,20:00,Matchweek 6,Mon,Home,D,0,0,Trabzonspor,36,Furkan Soyalp,4-1-4-1,4-2-3-1,Volkan Bayarslan,Gaziantep
+2024-09-29,16:00,Matchweek 7,Sun,Away,L,2,3,Eyüpspor,37,Alexandru Maxim,4-4-1-1,4-5-1,Arda Kardeşler,Gaziantep
+2024-10-06,19:00,Matchweek 8,Sun,Home,D,1,1,Beşiktaş,42,Alexandru Maxim,4-1-4-1,4-2-3-1,Muhammetali Metoğlu,Gaziantep
+2024-10-19,13:30,Matchweek 9,Sat,Away,D,2,2,Kayserispor,39,Alexandru Maxim,4-1-4-1,4-2-3-1,Halil Umut Meler,Gaziantep
+2024-10-27,13:30,Matchweek 10,Sun,Home,W,3,1,Konyaspor,54,Alexandru Maxim,3-1-4-2,4-2-3-1,Burak Pakkan,Gaziantep
+2024-11-01,20:00,Matchweek 11,Fri,Home,W,2,1,Göztepe,53,Alexandru Maxim,3-1-4-2,3-4-1-2,Kadir Sağlam,Gaziantep
+2024-11-09,16:00,Matchweek 12,Sat,Away,L,1,3,Hatayspor,58,Alexandru Maxim,3-1-4-2,4-2-3-1,Cihan Aydın,Gaziantep
+2024-11-23,16:00,Matchweek 13,Sat,Home,W,3,0,Başakşehir,41,Alexandru Maxim,4-1-3-2,4-3-3,Ozan Ergün,Gaziantep
+2024-12-02,20:00,Matchweek 14,Mon,Away,L,1,3,Fenerbahçe,46,Alexandru Maxim,3-1-4-2,4-2-3-1,Alper Akarsu,Gaziantep
+2024-12-09,20:00,Matchweek 15,Mon,Home,W,1,0,Rizespor,33,Mustafa Eskihellaç,4-2-3-1,4-2-3-1,Direnç Tonusluoğlu,Gaziantep
+2024-12-14,19:00,Matchweek 16,Sat,Away,L,0,3,Alanyaspor,43,Alexandru Maxim,4-2-3-1,4-2-3-1,Emre Kargın,Gaziantep
+2024-12-22,13:30,Matchweek 17,Sun,Home,W,2,0,Antalyaspor,45,Alexandru Maxim,4-3-3,4-2-3-1,Oğuzhan Çakir,Gaziantep
+2025-01-05,13:30,Matchweek 18,Sun,Away,D,2,2,Kasımpaşa,39,Alexandru Maxim,4-2-3-1,4-1-4-1,Cihan Aydın,Gaziantep
+2025-01-12,19:00,Matchweek 19,Sun,Home,W,1,0,Adana Demirspor,51,Alexandru Maxim,4-3-3,5-4-1,Ozan Ergün,Gaziantep
+2025-01-18,16:00,Matchweek 20,Sat,Home,D,0,0,BB Bodrumspor,58,Alexandru Maxim,4-1-4-1,4-3-3,Muhammetali Metoğlu,Gaziantep
+2025-01-24,20:00,Matchweek 21,Fri,Away,L,1,2,Samsunspor,39,Badou Ndiaye,3-5-2,4-2-3-1,Umit Öztürk,Gaziantep
+2025-02-03,20:00,Matchweek 22,Mon,Home,L,0,1,Galatasaray,48,Alexandru Maxim,3-1-4-2,3-4-1-2,Kadir Sağlam,Gaziantep
+2025-02-15,13:30,Matchweek 24,Sat,Home,W,2,1,Sivasspor,55,Alexandru Maxim,3-1-4-2,4-2-3-1,Ozan Ergün,Gaziantep
+2025-02-23,19:00,Matchweek 25,Sun,Away,L,2,3,Trabzonspor,48,Alexandru Maxim,4-2-3-1,4-2-3-1,Atilla Karaoğlan,Gaziantep
+2025-03-03,16:00,Matchweek 26,Mon,Home,W,3,1,Eyüpspor,51,Alexandru Maxim,3-5-2,4-1-4-1,Alper Akarsu,Gaziantep
+2025-03-10,20:30,Matchweek 27,Mon,Away,W,2,1,Beşiktaş,41,Alexandru Maxim,3-5-2,4-2-3-1,Zorbay Küçük,Gaziantep
+2025-03-15,13:30,Matchweek 28,Sat,Home,W,1,0,Kayserispor,42,Alexandru Maxim,4-3-3,4-2-3-1,Arda Kardeşler,Gaziantep
+2025-03-28,20:30,Matchweek 29,Fri,Away,L,0,1,Konyaspor,48,Alexandru Maxim,3-4-3,4-1-4-1,Oğuzhan Çakir,Gaziantep
+2025-04-07,20:00,Matchweek 30,Mon,Away,D,1,1,Göztepe,41,Alexandru Maxim,3-4-1-2,3-4-1-2,Adnan Deniz Kayatepe,Gaziantep
+2025-04-13,16:00,Matchweek 31,Sun,Home,W,2,1,Hatayspor,56,Alexandru Maxim,4-2-3-1,4-2-3-1,Ali Şansalan,Gaziantep
+2025-04-20,13:30,Matchweek 32,Sun,Away,L,1,2,Başakşehir,45,Alexandru Maxim,4-3-3,3-5-1-1,Zorbay Küçük,Gaziantep
+2025-04-26,19:00,Matchweek 33,Sat,Home,L,1,3,Fenerbahçe,40,Alexandru Maxim,3-1-4-2,3-4-1-2,Direnç Tonusluoğlu,Gaziantep
+2025-05-03,16:00,Matchweek 34,Sat,Away,L,0,2,Rizespor,56,Alexandru Maxim,4-2-3-1,4-2-3-1,Mehmet Türkmen,Gaziantep
+2025-05-09,20:00,Matchweek 35,Fri,Home,L,0,1,Alanyaspor,60,Alexandru Maxim,4-2-3-1,3-4-3,Kadir Sağlam,Gaziantep
+2025-05-18,19:00,Matchweek 36,Sun,Away,D,0,0,Antalyaspor,43,Alexandru Maxim,4-2-3-1,4-2-3-1,Alper Akarsu,Gaziantep
+2025-05-24,19:00,Matchweek 37,Sat,Home,D,2,2,Kasımpaşa,36,Alexandru Maxim,4-2-3-1,4-1-4-1,Fatih Tokail,Gaziantep
+2025-05-31,19:00,Matchweek 38,Sat,Away,D,2,2,Adana Demirspor,54,Alexandru Maxim,4-2-3-1,4-1-4-1,Alpaslan Şen,Gaziantep
+2024-08-10,21:45,Matchweek 1,Sat,Home,W,1,0,Adana Demirspor,53,Edin Džeko,4-2-3-1,5-4-1,Atilla Karaoğlan,Fenerbahce
+2024-08-17,21:45,Matchweek 2,Sat,Away,D,2,2,Göztepe,55,Edin Džeko,4-2-2-2,5-3-2,Kadir Sağlam,Fenerbahce
+2024-08-25,21:45,Matchweek 3,Sun,Away,W,5,0,Rizespor,52,Edin Džeko,4-2-3-1,4-2-3-1,Turgut Doman,Fenerbahce
+2024-08-30,21:00,Matchweek 4,Fri,Home,W,3,0,Alanyaspor,49,Edin Džeko,4-2-3-1,4-2-3-1,Mehmet Türkmen,Fenerbahce
+2024-09-15,17:00,Matchweek 5,Sun,Away,W,2,0,Kasımpaşa,42,Dušan Tadić,4-2-3-1,5-3-2,Halil Umut Meler,Fenerbahce
+2024-09-21,20:00,Matchweek 6,Sat,Home,L,1,3,Galatasaray,56,Edin Džeko,4-2-3-1,4-2-3-1,Atilla Karaoğlan,Fenerbahce
+2024-09-29,19:00,Matchweek 7,Sun,Away,W,2,0,Antalyaspor,49,Edin Džeko,4-2-3-1,4-3-3,Cihan Aydın,Fenerbahce
+2024-10-20,19:00,Matchweek 9,Sun,Away,D,2,2,Samsunspor,44,Dušan Tadić,4-1-4-1,4-2-3-1,Muhammetali Metoğlu,Fenerbahce
+2024-10-27,19:00,Matchweek 10,Sun,Home,W,2,0,BB Bodrumspor,66,Edin Džeko,4-4-2,4-2-3-1,Mehmet Türkmen,Fenerbahce
+2024-11-03,19:00,Matchweek 11,Sun,Away,W,3,2,Trabzonspor,52,Dušan Tadić,4-2-3-1,4-2-3-1,Oğuzhan Çakir,Fenerbahce
+2024-11-10,19:00,Matchweek 12,Sun,Home,W,4,0,Sivasspor,55,Dušan Tadić,4-2-3-1,4-1-4-1,Kadir Sağlam,Fenerbahce
+2024-11-23,16:00,Matchweek 13,Sat,Away,W,6,2,Kayserispor,51,Dušan Tadić,4-2-3-1,5-3-2,Direnç Tonusluoğlu,Fenerbahce
+2024-12-02,20:00,Matchweek 14,Mon,Home,W,3,1,Gaziantep FK,55,Dušan Tadić,4-2-3-1,3-1-4-2,Alper Akarsu,Fenerbahce
+2024-12-07,19:00,Matchweek 15,Sat,Away,L,0,1,Beşiktaş,51,Edin Džeko,4-2-3-1,4-2-3-1,Mehmet Türkmen,Fenerbahce
+2024-12-15,19:00,Matchweek 16,Sun,Home,W,3,1,Başakşehir,63,Edin Džeko,4-2-3-1,4-1-4-1,Ozan Ergün,Fenerbahce
+2024-12-20,20:00,Matchweek 17,Fri,Away,D,1,1,Eyüpspor,58,Dušan Tadić,4-2-3-1,4-1-4-1,Emre Kargın,Fenerbahce
+2025-01-05,19:00,Matchweek 18,Sun,Home,W,2,1,Hatayspor,62,Edin Džeko,3-4-1-2,4-2-3-1,Oğuzhan Çakir,Fenerbahce
+2025-01-13,20:00,Matchweek 19,Mon,Away,W,3,2,Konyaspor,45,Edin Džeko,3-4-1-2,4-1-4-1,Direnç Tonusluoğlu,Fenerbahce
+2025-01-19,19:00,Matchweek 20,Sun,Away,W,4,0,Adana Demirspor,59,Edin Džeko,3-1-4-2,5-4-1,Halil Umut Meler,Fenerbahce
+2025-01-26,19:00,Matchweek 21,Sun,Home,W,3,2,Göztepe,59,Edin Džeko,3-4-1-2,3-4-1-2,Atilla Karaoğlan,Fenerbahce
+2025-02-02,19:00,Matchweek 22,Sun,Home,W,3,2,Rizespor,67,Edin Džeko,3-4-1-2,4-2-3-1,Burak Pakkan,Fenerbahce
+2025-02-09,16:00,Matchweek 23,Sun,Away,W,2,0,Alanyaspor,47,Edin Džeko,3-4-1-2,4-2-3-1,Cihan Aydın,Fenerbahce
+2025-02-16,19:00,Matchweek 24,Sun,Home,W,3,1,Kasımpaşa,45,Mert Yandaş,3-4-1-2,3-5-1-1,Ali Şansalan,Fenerbahce
+2025-02-24,20:00,Matchweek 25,Mon,Away,D,0,0,Galatasaray,40,Edin Džeko,3-4-1-2,4-2-3-1,Slavko Vinčič,Fenerbahce
+2025-03-02,20:30,Matchweek 26,Sun,Home,W,3,0,Antalyaspor,49,Edin Džeko,3-4-1-2,4-3-3,Mehmet Türkmen,Fenerbahce
+2025-03-16,20:30,Matchweek 28,Sun,Home,D,0,0,Samsunspor,65,Edin Džeko,3-4-1-2,4-2-3-1,Cihan Aydın,Fenerbahce
+2025-03-28,20:30,Matchweek 29,Fri,Away,W,4,2,BB Bodrumspor,71,İrfan Kahveci,3-4-1-2,3-5-1-1,Atilla Karaoğlan,Fenerbahce
+2025-04-06,19:00,Matchweek 30,Sun,Home,W,4,1,Trabzonspor,51,Edin Džeko,4-2-3-1,5-4-1,Mehmet Türkmen,Fenerbahce
+2025-04-13,19:00,Matchweek 31,Sun,Away,W,3,1,Sivasspor,55,Edin Džeko,3-4-3,4-3-3,Yasin Kol,Fenerbahce
+2025-04-20,19:00,Matchweek 32,Sun,Home,D,3,3,Kayserispor,72,Dušan Tadić,4-2-3-1,5-4-1,Oğuzhan Çakir,Fenerbahce
+2025-04-26,19:00,Matchweek 33,Sat,Away,W,3,1,Gaziantep FK,60,Edin Džeko,3-4-1-2,3-1-4-2,Direnç Tonusluoğlu,Fenerbahce
+2025-05-04,19:00,Matchweek 34,Sun,Home,L,0,1,Beşiktaş,62,Fred,4-4-2,4-2-3-1,Yasin Kol,Fenerbahce
+2025-05-09,20:00,Matchweek 35,Fri,Away,W,4,1,Başakşehir,50,Edin Džeko,4-3-3,4-1-4-1,Burak Pakkan,Fenerbahce
+2025-05-18,19:00,Matchweek 36,Sun,Home,W,2,1,Eyüpspor,39,Dušan Tadić,3-4-1-2,4-1-4-1,Ozan Ergün,Fenerbahce
+2025-05-26,20:00,Matchweek 37,Mon,Away,L,2,4,Hatayspor,47,Edin Džeko,3-1-4-2,5-3-2,Yiğit Arslan,Fenerbahce
+2025-05-31,16:00,Matchweek 38,Sat,Home,W,2,1,Konyaspor,61,İrfan Kahveci,4-2-3-1,3-4-3,Oğuzhan Çakir,Fenerbahce
+2024-08-10,19:15,Matchweek 1,Sat,Home,L,2,3,Konyaspor,60,Kenneth Omeruo,4-1-4-1,4-2-3-1,Muhammetali Metoğlu,Kasimpasa
+2024-08-19,21:00,Matchweek 2,Mon,Away,D,1,1,Hatayspor,62,Aytaç Kara,4-1-4-1,4-1-4-1,Oğuzhan Çakir,Kasimpasa
+2024-08-25,19:15,Matchweek 3,Sun,Home,D,2,2,Adana Demirspor,53,Aytaç Kara,4-1-4-1,4-2-3-1,Abdullah Taşkınsoy,Kasimpasa
+2024-08-31,19:15,Matchweek 4,Sat,Away,W,1,0,Rizespor,39,Aytaç Kara,4-2-3-1,4-2-3-1,Ali Şansalan,Kasimpasa
+2024-09-15,17:00,Matchweek 5,Sun,Home,L,0,2,Fenerbahçe,58,Loret Sadiku,5-3-2,4-2-3-1,Halil Umut Meler,Kasimpasa
+2024-09-22,17:00,Matchweek 6,Sun,Home,D,0,0,Antalyaspor,57,Aytaç Kara,4-1-4-1,4-2-3-1,Burak Pakkan,Kasimpasa
+2024-09-28,19:00,Matchweek 7,Sat,Away,D,3,3,Galatasaray,50,Aytaç Kara,4-1-4-1,4-4-2,Oğuzhan Çakir,Kasimpasa
+2024-10-05,13:30,Matchweek 8,Sat,Home,D,0,0,BB Bodrumspor,74,Aytaç Kara,4-1-4-1,4-2-3-1,Direnç Tonusluoğlu,Kasimpasa
+2024-10-20,19:00,Matchweek 9,Sun,Away,W,2,1,Alanyaspor,46,Haris Hajradinović,4-1-4-1,4-2-3-1,Cihan Aydın,Kasimpasa
+2024-10-26,16:00,Matchweek 10,Sat,Home,L,1,4,Samsunspor,55,Aytaç Kara,4-1-4-1,4-2-3-1,Çağdaş Altay,Kasimpasa
+2024-11-02,19:00,Matchweek 11,Sat,Away,W,3,1,Beşiktaş,45,Sadık Çiftpınar,4-1-4-1,4-2-3-1,Zorbay Küçük,Kasimpasa
+2024-11-08,20:00,Matchweek 12,Fri,Home,L,1,2,Kayserispor,68,Sadık Çiftpınar,4-1-4-1,5-3-2,Mehmet Türkmen,Kasimpasa
+2024-11-24,13:30,Matchweek 13,Sun,Away,D,0,0,Sivasspor,66,Aytaç Kara,4-1-4-1,4-1-4-1,Burak Pakkan,Kasimpasa
+2024-12-06,20:00,Matchweek 15,Fri,Away,D,2,2,Trabzonspor,36,Aytaç Kara,4-1-4-1,4-2-3-1,Zorbay Küçük,Kasimpasa
+2024-12-13,20:00,Matchweek 16,Fri,Home,W,2,0,Eyüpspor,46,Aytaç Kara,4-1-4-1,4-1-4-1,Halil Umut Meler,Kasimpasa
+2024-12-23,20:00,Matchweek 17,Mon,Away,D,2,2,Başakşehir,51,Haris Hajradinović,4-1-4-1,4-3-3,Alper Akarsu,Kasimpasa
+2025-01-05,13:30,Matchweek 18,Sun,Home,D,2,2,Gaziantep FK,61,Aytaç Kara,4-1-4-1,4-2-3-1,Cihan Aydın,Kasimpasa
+2025-01-13,20:00,Matchweek 19,Mon,Away,L,0,5,Göztepe,51,Sadık Çiftpınar,4-1-4-1,3-4-1-2,Umit Öztürk,Kasimpasa
+2025-01-19,16:00,Matchweek 20,Sun,Away,D,3,3,Konyaspor,51,Aytaç Kara,4-1-4-1,4-1-4-1,Burak Pakkan,Kasimpasa
+2025-01-27,20:00,Matchweek 21,Mon,Home,W,5,4,Hatayspor,69,Aytaç Kara,4-1-4-1,4-3-3,Muhammetali Metoğlu,Kasimpasa
+2025-02-02,13:30,Matchweek 22,Sun,Away,W,5,3,Adana Demirspor,60,Aytaç Kara,4-2-3-1,4-2-3-1,Yasin Kol,Kasimpasa
+2025-02-09,13:30,Matchweek 23,Sun,Home,W,3,2,Rizespor,54,Aytaç Kara,4-1-4-1,4-2-3-1,Ozan Ergün,Kasimpasa
+2025-02-16,19:00,Matchweek 24,Sun,Away,L,1,3,Fenerbahçe,55,Haris Hajradinović,3-5-1-1,3-4-1-2,Ali Şansalan,Kasimpasa
+2025-02-22,16:00,Matchweek 25,Sat,Away,L,1,2,Antalyaspor,57,Haris Hajradinović,4-1-4-1,4-2-3-1,Adnan Deniz Kayatepe,Kasimpasa
+2025-03-02,16:00,Matchweek 26,Sun,Home,D,3,3,Galatasaray,47,Haris Hajradinović,4-1-4-1,4-2-3-1,Cihan Aydın,Kasimpasa
+2025-03-07,20:30,Matchweek 27,Fri,Away,L,0,1,BB Bodrumspor,66,Haris Hajradinović,4-1-4-1,4-2-3-1,Mehmet Türkmen,Kasimpasa
+2025-03-15,16:00,Matchweek 28,Sat,Home,W,2,1,Alanyaspor,45,Haris Hajradinović,3-5-2,3-4-3,Halil Umut Meler,Kasimpasa
+2025-03-29,16:00,Matchweek 29,Sat,Away,W,2,0,Samsunspor,32,Haris Hajradinović,5-3-2,4-3-3,Zorbay Küçük,Kasimpasa
+2025-04-07,20:00,Matchweek 30,Mon,Home,D,1,1,Beşiktaş,53,Aytaç Kara,3-5-2,4-2-3-1,Kadir Sağlam,Kasimpasa
+2025-04-13,16:00,Matchweek 31,Sun,Away,L,0,1,Kayserispor,52,Aytaç Kara,3-1-4-2,4-2-3-1,Abdullah Taşkınsoy,Kasimpasa
+2025-04-19,13:30,Matchweek 32,Sat,Home,W,3,1,Sivasspor,52,Aytaç Kara,4-1-4-1,4-1-4-1,Ali Şansalan,Kasimpasa
+2025-05-05,20:00,Matchweek 34,Mon,Home,D,1,1,Trabzonspor,53,Aytaç Kara,4-1-4-1,4-2-3-1,Halil Umut Meler,Kasimpasa
+2025-05-10,16:00,Matchweek 35,Sat,Away,W,3,0,Eyüpspor,49,Aytaç Kara,4-1-4-1,4-1-4-1,Adnan Deniz Kayatepe,Kasimpasa
+2025-05-18,19:00,Matchweek 36,Sun,Home,L,2,3,Başakşehir,55,Aytaç Kara,4-1-4-1,3-5-2,Atilla Karaoğlan,Kasimpasa
+2025-05-24,19:00,Matchweek 37,Sat,Away,D,2,2,Gaziantep FK,64,Aytaç Kara,4-1-4-1,4-2-3-1,Fatih Tokail,Kasimpasa
+2025-05-30,20:00,Matchweek 38,Fri,Home,L,1,2,Göztepe,67,Yasin Özcan,3-5-2,3-4-1-2,Sarper Barış Saka,Kasimpasa
+2024-08-11,21:45,Matchweek 1,Sun,Home,D,1,1,Eyüpspor,62,Efecan Karaca,3-4-1-2,4-1-4-1,Oğuzhan Çakir,Alanyaspor
+2024-08-18,19:15,Matchweek 2,Sun,Away,L,2,4,Başakşehir,53,Efecan Karaca,4-2-3-1,4-1-4-1,Arda Kardeşler,Alanyaspor
+2024-08-23,21:00,Matchweek 3,Fri,Home,D,1,1,Göztepe,68,Efecan Karaca,4-2-3-1,5-3-2,Muhammetali Metoğlu,Alanyaspor
+2024-08-30,21:00,Matchweek 4,Fri,Away,L,0,3,Fenerbahçe,51,Efecan Karaca,4-2-3-1,4-2-3-1,Mehmet Türkmen,Alanyaspor
+2024-09-15,20:00,Matchweek 5,Sun,Home,D,0,0,Hatayspor,57,Efecan Karaca,4-2-3-1,4-1-4-1,Ozan Ergün,Alanyaspor
+2024-09-22,20:00,Matchweek 6,Sun,Away,W,2,0,Adana Demirspor,46,Jure Balkovec,4-2-3-1,4-2-3-1,Emre Kargın,Alanyaspor
+2024-09-28,19:00,Matchweek 7,Sat,Home,W,1,0,Rizespor,44,Jure Balkovec,4-2-3-1,4-2-3-1,Abdullah Taşkınsoy,Alanyaspor
+2024-10-06,19:00,Matchweek 8,Sun,Away,L,0,1,Galatasaray,45,Efecan Karaca,4-2-3-1,4-2-3-1,Mehmet Türkmen,Alanyaspor
+2024-10-20,19:00,Matchweek 9,Sun,Home,L,1,2,Kasımpaşa,55,Efecan Karaca,4-2-3-1,4-1-4-1,Cihan Aydın,Alanyaspor
+2024-10-27,16:00,Matchweek 10,Sun,Home,L,1,2,Antalyaspor,53,Yusuf Özdemir,4-2-3-1,4-1-4-1,Yasin Kol,Alanyaspor
+2024-11-03,16:00,Matchweek 11,Sun,Away,D,0,0,BB Bodrumspor,67,Efecan Karaca,4-4-2,4-2-3-1,Ali Şansalan,Alanyaspor
+2024-11-24,16:00,Matchweek 13,Sun,Away,D,1,1,Samsunspor,51,Yusuf Özdemir,4-1-4-1,4-2-3-1,Zorbay Küçük,Alanyaspor
+2024-11-30,19:00,Matchweek 14,Sat,Home,W,2,1,Trabzonspor,48,Efecan Karaca,4-2-3-1,4-2-3-1,Burak Pakkan,Alanyaspor
+2024-12-08,16:00,Matchweek 15,Sun,Away,L,0,2,Kayserispor,61,Efecan Karaca,4-2-3-1,4-2-3-1,Ozan Ergün,Alanyaspor
+2024-12-14,19:00,Matchweek 16,Sat,Home,W,3,0,Gaziantep FK,57,Efecan Karaca,4-2-3-1,4-2-3-1,Emre Kargın,Alanyaspor
+2024-12-21,19:00,Matchweek 17,Sat,Away,D,1,1,Beşiktaş,44,Efecan Karaca,4-1-4-1,4-2-3-1,Cihan Aydın,Alanyaspor
+2025-01-03,20:00,Matchweek 18,Fri,Home,W,2,1,Konyaspor,48,Efecan Karaca,4-2-3-1,4-1-4-1,Zorbay Küçük,Alanyaspor
+2025-01-12,13:30,Matchweek 19,Sun,Away,D,1,1,Sivasspor,54,Efecan Karaca,4-2-3-1,4-2-3-1,Muhammetali Metoğlu,Alanyaspor
+2025-01-19,19:00,Matchweek 20,Sun,Away,L,0,3,Eyüpspor,39,Efecan Karaca,4-2-3-1,4-2-3-1,Yasin Kol,Alanyaspor
+2025-01-25,16:00,Matchweek 21,Sat,Home,W,5,4,Başakşehir,50,Jure Balkovec,4-3-3,3-5-2,Emre Kargın,Alanyaspor
+2025-02-02,16:00,Matchweek 22,Sun,Away,W,1,0,Göztepe,43,Efecan Karaca,4-3-3,3-4-1-2,Arda Kardeşler,Alanyaspor
+2025-02-09,16:00,Matchweek 23,Sun,Home,L,0,2,Fenerbahçe,53,Efecan Karaca,4-2-3-1,3-4-1-2,Cihan Aydın,Alanyaspor
+2025-02-16,13:30,Matchweek 24,Sun,Away,L,0,1,Hatayspor,57,Efecan Karaca,4-2-3-1,4-2-3-1,Adnan Deniz Kayatepe,Alanyaspor
+2025-02-23,16:00,Matchweek 25,Sun,Home,W,3,2,Adana Demirspor,65,Efecan Karaca,4-2-3-1,4-2-3-1,Ozan Ergün,Alanyaspor
+2025-03-02,13:30,Matchweek 26,Sun,Away,L,1,3,Rizespor,48,Fatih Aksoy,4-2-3-1,4-2-3-1,Ali Şansalan,Alanyaspor
+2025-03-09,20:30,Matchweek 27,Sun,Home,L,1,2,Galatasaray,35,Fatih Aksoy,5-3-2,4-2-3-1,Yasin Kol,Alanyaspor
+2025-03-15,16:00,Matchweek 28,Sat,Away,L,1,2,Kasımpaşa,55,Fatih Aksoy,3-4-3,3-5-2,Halil Umut Meler,Alanyaspor
+2025-03-28,16:00,Matchweek 29,Fri,Away,L,1,2,Antalyaspor,45,Efecan Karaca,5-4-1,4-1-4-1,Burak Pakkan,Alanyaspor
+2025-04-06,13:30,Matchweek 30,Sun,Home,L,0,1,BB Bodrumspor,59,Fatih Aksoy,3-4-3,4-2-3-1,Arda Kardeşler,Alanyaspor
+2025-04-21,20:00,Matchweek 32,Mon,Home,W,1,0,Samsunspor,35,Fatih Aksoy,3-4-3,4-2-3-1,Atilla Karaoğlan,Alanyaspor
+2025-04-27,16:00,Matchweek 33,Sun,Away,L,3,4,Trabzonspor,51,Fatih Aksoy,3-4-3,4-1-4-1,Ali Şansalan,Alanyaspor
+2025-05-03,16:00,Matchweek 34,Sat,Home,D,1,1,Kayserispor,56,Jure Balkovec,3-4-3,4-1-4-1,Umit Öztürk,Alanyaspor
+2025-05-09,20:00,Matchweek 35,Fri,Away,W,1,0,Gaziantep FK,40,Fatih Aksoy,3-4-3,4-2-3-1,Kadir Sağlam,Alanyaspor
+2025-05-18,19:00,Matchweek 36,Sun,Home,D,1,1,Beşiktaş,40,Fatih Aksoy,3-4-3,4-2-3-1,Mehmet Türkmen,Alanyaspor
+2025-05-25,19:00,Matchweek 37,Sun,Away,W,2,1,Konyaspor,47,Fatih Aksoy,3-4-3,3-4-3,Atilla Karaoğlan,Alanyaspor
+2025-05-31,19:00,Matchweek 38,Sat,Home,W,2,0,Sivasspor,65,Efecan Karaca,3-4-3,4-1-4-1,Kadir Sağlam,Alanyaspor
+2024-08-10,21:45,Matchweek 1,Sat,Home,D,0,0,Göztepe,63,Veysel Sarı,3-4-3,5-3-2,Zorbay Küçük,Antalyaspor
+2024-08-18,21:45,Matchweek 2,Sun,Away,L,2,4,Beşiktaş,44,Veysel Sarı,3-5-2,4-2-3-1,Mehmet Türkmen,Antalyaspor
+2024-08-25,21:45,Matchweek 3,Sun,Home,W,3,2,Hatayspor,63,Erdal Rakip,3-4-3,4-1-4-1,Atilla Karaoğlan,Antalyaspor
+2024-09-01,19:15,Matchweek 4,Sun,Away,L,2,5,Başakşehir,45,Sam Larsson,4-2-3-1,4-1-4-1,Oğuzhan Çakir,Antalyaspor
+2024-09-16,20:00,Matchweek 5,Mon,Home,W,2,1,Adana Demirspor,50,Veysel Sarı,4-2-3-1,4-2-3-1,Yasin Kol,Antalyaspor
+2024-09-22,17:00,Matchweek 6,Sun,Away,D,0,0,Kasımpaşa,43,Veysel Sarı,4-2-3-1,4-1-4-1,Burak Pakkan,Antalyaspor
+2024-09-29,19:00,Matchweek 7,Sun,Home,L,0,2,Fenerbahçe,51,Veysel Sarı,4-3-3,4-2-3-1,Cihan Aydın,Antalyaspor
+2024-10-04,20:00,Matchweek 8,Fri,Away,L,1,2,Rizespor,67,Veysel Sarı,4-2-3-1,4-2-3-1,Burak Pakkan,Antalyaspor
+2024-10-19,19:00,Matchweek 9,Sat,Home,L,0,3,Galatasaray,49,Veysel Sarı,4-2-3-1,4-2-3-1,Ali Şansalan,Antalyaspor
+2024-10-27,16:00,Matchweek 10,Sun,Away,W,2,1,Alanyaspor,48,Veysel Sarı,4-1-4-1,4-2-3-1,Yasin Kol,Antalyaspor
+2024-11-04,20:00,Matchweek 11,Mon,Away,L,0,2,Samsunspor,57,Veysel Sarı,4-2-3-1,4-2-3-1,Direnç Tonusluoğlu,Antalyaspor
+2024-11-09,13:30,Matchweek 12,Sat,Home,W,3,2,BB Bodrumspor,59,Veysel Sarı,4-2-3-1,4-1-4-1,Alper Akarsu,Antalyaspor
+2024-11-29,20:00,Matchweek 14,Fri,Home,W,2,1,Sivasspor,58,Veysel Sarı,4-2-3-1,4-4-1-1,Yasin Kol,Antalyaspor
+2024-12-07,13:30,Matchweek 15,Sat,Away,D,1,1,Konyaspor,60,Veysel Sarı,4-1-4-1,4-1-4-1,Halil Umut Meler,Antalyaspor
+2024-12-15,16:00,Matchweek 16,Sun,Home,W,2,0,Kayserispor,51,Veysel Sarı,4-2-3-1,4-5-1,Ali Şansalan,Antalyaspor
+2024-12-22,13:30,Matchweek 17,Sun,Away,L,0,2,Gaziantep FK,55,Veysel Sarı,4-2-3-1,4-3-3,Oğuzhan Çakir,Antalyaspor
+2025-01-04,16:00,Matchweek 18,Sat,Home,L,1,4,Eyüpspor,52,Veysel Sarı,4-2-3-1,4-2-3-1,Muhammetali Metoğlu,Antalyaspor
+2025-01-12,16:00,Matchweek 19,Sun,Away,L,0,5,Trabzonspor,51,Güray Vural,4-2-3-1,4-2-3-1,Cihan Aydın,Antalyaspor
+2025-01-19,13:30,Matchweek 20,Sun,Away,L,0,1,Göztepe,59,Veysel Sarı,4-1-4-1,3-4-1-2,Çağdaş Altay,Antalyaspor
+2025-01-26,16:00,Matchweek 21,Sun,Home,D,1,1,Beşiktaş,46,Veysel Sarı,4-4-2,4-2-3-1,Oğuzhan Çakir,Antalyaspor
+2025-02-01,13:30,Matchweek 22,Sat,Away,W,3,2,Hatayspor,44,Veysel Sarı,4-4-2,4-1-4-1,Direnç Tonusluoğlu,Antalyaspor
+2025-02-09,19:00,Matchweek 23,Sun,Home,D,0,0,Başakşehir,48,Veysel Sarı,4-2-3-1,3-1-4-2,Zorbay Küçük,Antalyaspor
+2025-02-14,20:00,Matchweek 24,Fri,Away,D,1,1,Adana Demirspor,61,Veysel Sarı,4-3-3,4-2-3-1,Kadir Sağlam,Antalyaspor
+2025-02-22,16:00,Matchweek 25,Sat,Home,W,2,1,Kasımpaşa,43,Veysel Sarı,4-2-3-1,4-1-4-1,Adnan Deniz Kayatepe,Antalyaspor
+2025-03-02,20:30,Matchweek 26,Sun,Away,L,0,3,Fenerbahçe,51,Veysel Sarı,4-3-3,3-4-1-2,Mehmet Türkmen,Antalyaspor
+2025-03-08,16:00,Matchweek 27,Sat,Home,W,2,1,Rizespor,59,Veysel Sarı,4-2-3-1,4-2-3-1,Cihan Aydın,Antalyaspor
+2025-03-14,20:30,Matchweek 28,Fri,Away,L,0,4,Galatasaray,39,Veysel Sarı,5-4-1,4-2-3-1,Ozan Ergün,Antalyaspor
+2025-03-28,16:00,Matchweek 29,Fri,Home,W,2,1,Alanyaspor,55,Veysel Sarı,4-1-4-1,5-4-1,Burak Pakkan,Antalyaspor
+2025-04-05,19:00,Matchweek 30,Sat,Home,W,2,1,Samsunspor,52,Veysel Sarı,4-2-3-1,4-2-3-1,Umit Öztürk,Antalyaspor
+2025-04-12,19:00,Matchweek 31,Sat,Away,D,0,0,BB Bodrumspor,49,Güray Vural,4-2-3-1,4-1-4-1,Direnç Tonusluoğlu,Antalyaspor
+2025-04-26,16:00,Matchweek 33,Sat,Away,L,0,2,Sivasspor,56,Veysel Sarı,4-2-3-1,4-1-4-1,Burak Pakkan,Antalyaspor
+2025-05-02,20:00,Matchweek 34,Fri,Home,W,1,0,Konyaspor,49,Veysel Sarı,4-2-3-1,4-1-4-1,Cihan Aydın,Antalyaspor
+2025-05-12,20:00,Matchweek 35,Mon,Away,L,1,3,Kayserispor,50,Veysel Sarı,4-2-3-1,4-2-3-1,Arda Kardeşler,Antalyaspor
+2025-05-18,19:00,Matchweek 36,Sun,Home,D,0,0,Gaziantep FK,57,Güray Vural,4-2-3-1,4-2-3-1,Alper Akarsu,Antalyaspor
+2025-05-24,16:00,Matchweek 37,Sat,Away,L,1,2,Eyüpspor,41,Veysel Sarı,3-4-3,4-1-4-1,Oğuzhan Aksu,Antalyaspor
+2025-05-30,20:00,Matchweek 38,Fri,Home,L,0,2,Trabzonspor,47,Veysel Sarı,4-1-4-1,3-5-2,Ali Yılmaz,Antalyaspor
+2024-08-11,21:45,Matchweek 1,Sun,Away,W,2,0,Samsunspor,42,Mert Günok,4-2-3-1,4-1-4-1,Ali Şansalan,Besiktas
+2024-08-18,21:45,Matchweek 2,Sun,Home,W,4,2,Antalyaspor,56,Mert Günok,4-2-3-1,3-5-2,Mehmet Türkmen,Besiktas
+2024-09-01,21:45,Matchweek 4,Sun,Home,W,2,0,Sivasspor,67,Mert Günok,4-2-3-1,5-4-1,Direnç Tonusluoğlu,Besiktas
+2024-09-15,20:00,Matchweek 5,Sun,Away,D,1,1,Trabzonspor,76,Mert Günok,4-2-3-1,4-2-3-1,Ali Şansalan,Besiktas
+2024-09-22,20:00,Matchweek 6,Sun,Home,W,2,1,Eyüpspor,62,Mert Günok,3-4-3,4-1-4-1,Zorbay Küçük,Besiktas
+2024-09-30,20:00,Matchweek 7,Mon,Away,W,3,0,Kayserispor,52,Mert Günok,4-2-3-1,4-1-4-1,Atilla Karaoğlan,Besiktas
+2024-10-06,19:00,Matchweek 8,Sun,Away,D,1,1,Gaziantep FK,58,Mert Günok,4-2-3-1,4-1-4-1,Muhammetali Metoğlu,Besiktas
+2024-10-20,16:00,Matchweek 9,Sun,Home,W,2,0,Konyaspor,56,Mert Günok,4-2-3-1,4-2-3-1,Kadir Sağlam,Besiktas
+2024-10-28,20:00,Matchweek 10,Mon,Away,L,1,2,Galatasaray,61,Ersin Destanoğlu,4-2-3-1,4-2-2-2,Arda Kardeşler,Besiktas
+2024-11-02,19:00,Matchweek 11,Sat,Home,L,1,3,Kasımpaşa,55,Mert Günok,4-2-3-1,4-1-4-1,Zorbay Küçük,Besiktas
+2024-11-10,19:00,Matchweek 12,Sun,Away,D,0,0,Başakşehir,61,Mert Günok,4-2-3-1,4-1-4-1,Turgut Doman,Besiktas
+2024-11-24,19:00,Matchweek 13,Sun,Home,L,2,4,Göztepe,63,Mert Günok,3-4-3,5-3-2,Alper Akarsu,Besiktas
+2024-12-02,20:00,Matchweek 14,Mon,Away,D,1,1,Hatayspor,56,Mert Günok,4-2-3-1,4-2-3-1,Kadir Sağlam,Besiktas
+2024-12-07,19:00,Matchweek 15,Sat,Home,W,1,0,Fenerbahçe,49,Mert Günok,4-2-3-1,4-2-3-1,Mehmet Türkmen,Besiktas
+2024-12-16,19:00,Matchweek 16,Mon,Away,L,1,2,Adana Demirspor,65,Mert Günok,4-2-3-1,4-2-3-1,Oğuzhan Çakir,Besiktas
+2024-12-21,19:00,Matchweek 17,Sat,Home,D,1,1,Alanyaspor,56,Mert Günok,4-2-3-1,4-1-4-1,Cihan Aydın,Besiktas
+2025-01-03,20:00,Matchweek 18,Fri,Away,D,1,1,Rizespor,53,Mert Günok,4-2-3-1,4-2-3-1,Ozan Ergün,Besiktas
+2025-01-11,19:00,Matchweek 19,Sat,Home,W,2,1,BB Bodrumspor,52,Mert Günok,4-2-3-1,4-1-4-1,Mehmet Türkmen,Besiktas
+2025-01-18,19:00,Matchweek 20,Sat,Home,D,0,0,Samsunspor,66,Mert Günok,4-2-3-1,4-2-3-1,Kadir Sağlam,Besiktas
+2025-01-26,16:00,Matchweek 21,Sun,Away,D,1,1,Antalyaspor,54,Mert Günok,4-2-3-1,4-4-2,Oğuzhan Çakir,Besiktas
+2025-02-08,19:00,Matchweek 23,Sat,Away,W,2,0,Sivasspor,49,Mert Günok,4-2-3-1,4-3-3,Ali Şansalan,Besiktas
+2025-02-15,19:00,Matchweek 24,Sat,Home,W,2,1,Trabzonspor,49,Mert Günok,4-2-3-1,4-2-3-1,Cihan Aydın,Besiktas
+2025-02-21,20:00,Matchweek 25,Fri,Away,W,3,1,Eyüpspor,55,Mert Günok,4-2-3-1,4-1-4-1,Muhammetali Metoğlu,Besiktas
+2025-03-01,20:30,Matchweek 26,Sat,Home,W,2,0,Kayserispor,49,Mert Günok,4-2-3-1,4-2-3-1,Halil Umut Meler,Besiktas
+2025-03-10,20:30,Matchweek 27,Mon,Home,L,1,2,Gaziantep FK,59,Mert Günok,4-2-3-1,3-5-2,Zorbay Küçük,Besiktas
+2025-03-15,20:30,Matchweek 28,Sat,Away,L,0,1,Konyaspor,66,Mert Günok,4-2-3-1,3-4-3,Ali Şansalan,Besiktas
+2025-03-29,20:30,Matchweek 29,Sat,Home,W,2,1,Galatasaray,53,Mert Günok,4-2-3-1,4-2-3-1,Yasin Kol,Besiktas
+2025-04-07,20:00,Matchweek 30,Mon,Away,D,1,1,Kasımpaşa,47,Mert Günok,4-2-3-1,3-5-2,Kadir Sağlam,Besiktas
+2025-04-12,19:00,Matchweek 31,Sat,Home,L,0,2,Başakşehir,56,Mert Günok,4-2-3-1,4-1-4-1,Cihan Aydın,Besiktas
+2025-04-19,19:00,Matchweek 32,Sat,Away,D,1,1,Göztepe,56,Mert Günok,4-1-4-1,3-4-1-2,Ozan Ergün,Besiktas
+2025-04-25,20:00,Matchweek 33,Fri,Home,W,5,1,Hatayspor,52,Mert Günok,4-2-3-1,4-2-3-1,Adnan Deniz Kayatepe,Besiktas
+2025-05-04,19:00,Matchweek 34,Sun,Away,W,1,0,Fenerbahçe,38,Mert Günok,4-2-3-1,4-4-2,Yasin Kol,Besiktas
+2025-05-11,19:00,Matchweek 35,Sun,Home,W,4,1,Adana Demirspor,63,Ersin Destanoğlu,4-2-3-1,5-3-2,Çağdaş Altay,Besiktas
+2025-05-18,19:00,Matchweek 36,Sun,Away,D,1,1,Alanyaspor,60,Mert Günok,4-2-3-1,3-4-3,Mehmet Türkmen,Besiktas
+2025-05-25,19:00,Matchweek 37,Sun,Home,L,1,2,Rizespor,58,Mert Günok,4-2-3-1,4-2-3-1,Halil Umut Meler,Besiktas
+2025-06-01,19:00,Matchweek 38,Sun,Away,W,4,0,BB Bodrumspor,60,Mert Günok,4-3-3,4-2-3-1,Cihan Aydın,Besiktas
+2024-08-11,21:45,Matchweek 1,Sun,Home,L,0,2,Beşiktaş,58,Zeki Yavru,4-1-4-1,4-2-3-1,Ali Şansalan,Samsunspor
+2024-08-18,21:45,Matchweek 2,Sun,Away,W,1,0,Gaziantep FK,52,Zeki Yavru,4-1-4-1,4-2-3-1,Emre Kargın,Samsunspor
+2024-09-01,21:45,Matchweek 4,Sun,Away,W,3,0,Hatayspor,46,Zeki Yavru,4-1-4-1,4-5-1,Cihan Aydın,Samsunspor
+2024-09-14,17:00,Matchweek 5,Sat,Home,L,0,1,Konyaspor,67,Zeki Yavru,4-1-4-1,4-2-3-1,Oğuzhan Çakir,Samsunspor
+2024-09-18,20:00,Matchweek 3,Wed,Home,W,2,0,Başakşehir,37,Zeki Yavru,4-2-3-1,4-1-4-1,Direnç Tonusluoğlu,Samsunspor
+2024-09-22,17:00,Matchweek 6,Sun,Away,W,1,0,Rizespor,36,Zeki Yavru,4-2-3-1,4-2-3-1,Kadir Sağlam,Samsunspor
+2024-09-28,16:00,Matchweek 7,Sat,Home,W,4,3,Göztepe,70,Zeki Yavru,4-3-3,3-5-2,Mehmet Türkmen,Samsunspor
+2024-10-06,16:00,Matchweek 8,Sun,Away,W,3,1,Adana Demirspor,56,Zeki Yavru,4-3-3,4-2-3-1,Alper Akarsu,Samsunspor
+2024-10-20,19:00,Matchweek 9,Sun,Home,D,2,2,Fenerbahçe,56,Zeki Yavru,4-2-3-1,4-1-4-1,Muhammetali Metoğlu,Samsunspor
+2024-10-26,16:00,Matchweek 10,Sat,Away,W,4,1,Kasımpaşa,45,Zeki Yavru,4-2-3-1,4-1-4-1,Çağdaş Altay,Samsunspor
+2024-11-04,20:00,Matchweek 11,Mon,Home,W,2,0,Antalyaspor,43,Zeki Yavru,4-2-3-1,4-2-3-1,Direnç Tonusluoğlu,Samsunspor
+2024-11-10,16:00,Matchweek 12,Sun,Away,L,2,3,Galatasaray,41,Zeki Yavru,4-2-3-1,4-2-3-1,Halil Umut Meler,Samsunspor
+2024-11-24,16:00,Matchweek 13,Sun,Home,D,1,1,Alanyaspor,50,Zeki Yavru,4-2-3-1,4-1-4-1,Zorbay Küçük,Samsunspor
+2024-11-30,13:30,Matchweek 14,Sat,Home,W,4,0,BB Bodrumspor,48,Zeki Yavru,4-2-3-1,4-4-2,Ozan Ergün,Samsunspor
+2024-12-08,13:30,Matchweek 15,Sun,Away,L,0,3,Eyüpspor,42,Zeki Yavru,4-2-3-1,4-4-2,Atilla Karaoğlan,Samsunspor
+2024-12-21,16:00,Matchweek 17,Sat,Away,D,0,0,Sivasspor,54,Zeki Yavru,4-2-3-1,4-2-3-1,Ali Şansalan,Samsunspor
+2025-01-04,20:00,Matchweek 18,Sat,Home,W,2,1,Trabzonspor,36,Zeki Yavru,4-2-3-1,4-2-3-1,Mehmet Türkmen,Samsunspor
+2025-01-11,13:30,Matchweek 19,Sat,Away,W,1,0,Kayserispor,39,Zeki Yavru,4-2-3-1,4-2-3-1,Zorbay Küçük,Samsunspor
+2025-01-18,19:00,Matchweek 20,Sat,Away,D,0,0,Beşiktaş,34,Emre Kılınç,4-2-3-1,4-2-3-1,Kadir Sağlam,Samsunspor
+2025-01-24,20:00,Matchweek 21,Fri,Home,W,2,1,Gaziantep FK,61,Zeki Yavru,4-2-3-1,3-5-2,Umit Öztürk,Samsunspor
+2025-02-01,19:00,Matchweek 22,Sat,Away,L,0,4,Başakşehir,56,Zeki Yavru,4-2-3-1,3-1-4-2,Çağdaş Altay,Samsunspor
+2025-02-07,20:00,Matchweek 23,Fri,Home,W,2,0,Hatayspor,46,Zeki Yavru,4-2-3-1,4-3-3,Alper Akarsu,Samsunspor
+2025-02-16,16:00,Matchweek 24,Sun,Away,W,1,0,Konyaspor,45,Zeki Yavru,4-2-3-1,4-1-4-1,Yasin Kol,Samsunspor
+2025-02-22,19:00,Matchweek 25,Sat,Home,L,2,3,Rizespor,47,Zeki Yavru,4-2-3-1,4-2-3-1,Halil Umut Meler,Samsunspor
+2025-03-03,20:30,Matchweek 26,Mon,Away,D,2,2,Göztepe,59,Zeki Yavru,4-2-3-1,3-4-1-2,Oğuzhan Çakir,Samsunspor
+2025-03-09,16:00,Matchweek 27,Sun,Home,W,3,2,Adana Demirspor,61,Zeki Yavru,4-3-3,5-3-2,Arda Kardeşler,Samsunspor
+2025-03-16,20:30,Matchweek 28,Sun,Away,D,0,0,Fenerbahçe,35,Zeki Yavru,4-2-3-1,3-4-1-2,Cihan Aydın,Samsunspor
+2025-03-29,16:00,Matchweek 29,Sat,Home,L,0,2,Kasımpaşa,68,Zeki Yavru,4-3-3,5-3-2,Zorbay Küçük,Samsunspor
+2025-04-05,19:00,Matchweek 30,Sat,Away,L,1,2,Antalyaspor,48,Zeki Yavru,4-2-3-1,4-2-3-1,Umit Öztürk,Samsunspor
+2025-04-11,20:00,Matchweek 31,Fri,Home,L,0,2,Galatasaray,36,Zeki Yavru,4-1-4-1,4-2-3-1,Ozan Ergün,Samsunspor
+2025-04-21,20:00,Matchweek 32,Mon,Away,L,0,1,Alanyaspor,65,Zeki Yavru,4-2-3-1,3-4-3,Atilla Karaoğlan,Samsunspor
+2025-04-26,19:00,Matchweek 33,Sat,Away,W,2,1,BB Bodrumspor,46,Zeki Yavru,3-4-1-2,4-2-2-2,Yasin Kol,Samsunspor
+2025-05-04,16:00,Matchweek 34,Sun,Home,W,3,0,Eyüpspor,36,Zeki Yavru,4-2-3-1,4-2-3-1,Muhammetali Metoğlu,Samsunspor
+2025-05-18,19:00,Matchweek 36,Sun,Home,W,1,0,Sivasspor,59,Zeki Yavru,4-2-3-1,4-1-4-1,Halil Umut Meler,Samsunspor
+2025-05-25,19:00,Matchweek 37,Sun,Away,D,2,2,Trabzonspor,37,Zeki Yavru,4-2-3-1,4-4-2,Ozan Ergün,Samsunspor
+2025-06-01,19:00,Matchweek 38,Sun,Home,W,2,1,Kayserispor,73,Zeki Yavru,4-1-4-1,4-1-4-1,Atilla Karaoğlan,Samsunspor
+2024-08-12,21:00,Matchweek 1,Mon,Home,L,0,1,Gaziantep FK,62,Samet Yalçın,4-2-3-1,4-3-3,Mehmet Türkmen,BB
+2024-08-19,21:00,Matchweek 2,Mon,Away,L,1,4,Eyüpspor,36,Samet Yalçın,4-2-3-1,4-1-4-1,Halil Umut Meler,BB
+2024-08-24,21:45,Matchweek 3,Sat,Home,W,3,1,Konyaspor,37,Samet Yalçın,4-1-4-1,4-2-3-1,Çağdaş Altay,BB
+2024-08-31,21:45,Matchweek 4,Sat,Away,L,0,2,Göztepe,51,Samet Yalçın,4-1-4-1,3-4-1-2,Abdullah Taşkınsoy,BB
+2024-09-14,20:00,Matchweek 5,Sat,Home,L,0,1,Başakşehir,36,Fredy,4-4-2,4-1-4-1,Zorbay Küçük,BB
+2024-09-20,20:00,Matchweek 6,Fri,Away,W,1,0,Hatayspor,34,Ondřej Čelůstka,4-2-3-1,4-1-4-1,Umit Öztürk,BB
+2024-09-29,19:00,Matchweek 7,Sun,Home,W,3,1,Adana Demirspor,47,Ondřej Čelůstka,4-2-3-1,4-2-3-1,Turgut Doman,BB
+2024-10-05,13:30,Matchweek 8,Sat,Away,D,0,0,Kasımpaşa,26,Ondřej Čelůstka,4-2-3-1,4-1-4-1,Direnç Tonusluoğlu,BB
+2024-10-21,20:00,Matchweek 9,Mon,Home,L,0,1,Rizespor,40,Ondřej Čelůstka,4-1-4-1,4-2-3-1,Oğuzhan Çakir,BB
+2024-10-27,19:00,Matchweek 10,Sun,Away,L,0,2,Fenerbahçe,34,Ondřej Čelůstka,4-2-3-1,4-4-2,Mehmet Türkmen,BB
+2024-11-03,16:00,Matchweek 11,Sun,Home,D,0,0,Alanyaspor,33,Ondřej Čelůstka,4-2-3-1,4-4-2,Ali Şansalan,BB
+2024-11-09,13:30,Matchweek 12,Sat,Away,L,2,3,Antalyaspor,41,Ondřej Čelůstka,4-1-4-1,4-2-3-1,Alper Akarsu,BB
+2024-11-23,19:00,Matchweek 13,Sat,Home,L,0,1,Galatasaray,33,Ondřej Čelůstka,4-1-4-1,3-4-1-2,Muhammetali Metoğlu,BB
+2024-11-30,13:30,Matchweek 14,Sat,Away,L,0,4,Samsunspor,52,Ondřej Čelůstka,4-4-2,4-2-3-1,Ozan Ergün,BB
+2024-12-13,20:00,Matchweek 16,Fri,Home,W,2,0,Sivasspor,45,Ondřej Čelůstka,4-2-3-1,4-1-4-1,Cihan Aydın,BB
+2024-12-22,19:00,Matchweek 17,Sun,Away,L,0,1,Trabzonspor,26,Ondřej Čelůstka,4-2-3-1,4-2-3-1,Ozan Ergün,BB
+2025-01-05,16:00,Matchweek 18,Sun,Home,D,1,1,Kayserispor,51,Fredy,4-3-3,4-2-3-1,Yasin Kol,BB
+2025-01-11,19:00,Matchweek 19,Sat,Away,L,1,2,Beşiktaş,48,Ondřej Čelůstka,4-1-4-1,4-2-3-1,Mehmet Türkmen,BB
+2025-01-18,16:00,Matchweek 20,Sat,Away,D,0,0,Gaziantep FK,42,Fredy,4-3-3,4-1-4-1,Muhammetali Metoğlu,BB
+2025-01-26,16:00,Matchweek 21,Sun,Home,L,0,1,Eyüpspor,55,Ondřej Čelůstka,4-3-3,4-2-3-1,Ozan Ergün,BB
+2025-01-31,20:00,Matchweek 22,Fri,Away,L,1,3,Konyaspor,57,Celal Dumanlı,4-2-3-1,4-1-4-1,Umit Öztürk,BB
+2025-02-10,20:00,Matchweek 23,Mon,Home,D,0,0,Göztepe,44,Ondřej Čelůstka,4-2-3-1,3-4-3,Yasin Kol,BB
+2025-02-15,16:00,Matchweek 24,Sat,Away,W,1,0,Başakşehir,34,Ondřej Čelůstka,4-4-2,3-1-4-2,Halil Umut Meler,BB
+2025-02-21,20:00,Matchweek 25,Fri,Home,W,1,0,Hatayspor,46,Ondřej Čelůstka,4-2-3-1,4-2-3-1,Ali Şansalan,BB
+2025-03-01,16:00,Matchweek 26,Sat,Away,D,0,0,Adana Demirspor,50,Ondřej Čelůstka,4-2-3-1,4-2-3-1,Çağdaş Altay,BB
+2025-03-07,20:30,Matchweek 27,Fri,Home,W,1,0,Kasımpaşa,35,Erkan Değişmez,4-2-3-1,4-1-4-1,Mehmet Türkmen,BB
+2025-03-16,13:30,Matchweek 28,Sun,Away,W,2,0,Rizespor,40,Erkan Değişmez,4-3-1-2,4-2-3-1,Kadir Sağlam,BB
+2025-03-28,20:30,Matchweek 29,Fri,Home,L,2,4,Fenerbahçe,29,Erkan Değişmez,3-5-1-1,3-4-1-2,Atilla Karaoğlan,BB
+2025-04-06,13:30,Matchweek 30,Sun,Away,W,1,0,Alanyaspor,41,Erkan Değişmez,4-2-3-1,3-4-3,Arda Kardeşler,BB
+2025-04-12,19:00,Matchweek 31,Sat,Home,D,0,0,Antalyaspor,52,Ondřej Čelůstka,4-1-4-1,4-2-3-1,Direnç Tonusluoğlu,BB
+2025-04-18,20:00,Matchweek 32,Fri,Away,L,0,2,Galatasaray,29,Ondřej Čelůstka,5-3-2,4-2-3-1,Mehmet Türkmen,BB
+2025-04-26,19:00,Matchweek 33,Sat,Home,L,1,2,Samsunspor,54,Fredy,4-2-2-2,3-4-1-2,Yasin Kol,BB
+2025-05-11,16:00,Matchweek 35,Sun,Away,D,0,0,Sivasspor,38,Fredy,4-3-1-2,4-1-4-1,Umit Öztürk,BB
+2025-05-18,19:00,Matchweek 36,Sun,Home,D,1,1,Trabzonspor,34,Fredy,5-3-2,4-2-3-1,Çağdaş Altay,BB
+2025-05-25,19:00,Matchweek 37,Sun,Away,D,1,1,Kayserispor,44,Fredy,4-2-3-1,4-1-4-1,Kadir Sağlam,BB
+2025-06-01,19:00,Matchweek 38,Sun,Home,L,0,4,Beşiktaş,40,Fredy,4-2-3-1,4-3-3,Cihan Aydın,BB
+2024-08-11,21:45,Matchweek 1,Sun,Away,D,1,1,Alanyaspor,38,Caner Erkin,4-1-4-1,3-4-1-2,Oğuzhan Çakir,Eyupspor
+2024-08-19,21:00,Matchweek 2,Mon,Home,W,4,1,BB Bodrumspor,65,Luccas Claro,4-1-4-1,4-2-3-1,Halil Umut Meler,Eyupspor
+2024-08-24,19:15,Matchweek 3,Sat,Away,W,1,0,Sivasspor,54,Caner Erkin,4-1-4-1,4-2-3-1,Zorbay Küçük,Eyupspor
+2024-09-01,19:15,Matchweek 4,Sun,Home,D,0,0,Trabzonspor,47,Luccas Claro,4-3-3,4-2-3-1,Atilla Karaoğlan,Eyupspor
+2024-09-15,17:00,Matchweek 5,Sun,Away,D,2,2,Kayserispor,41,Caner Erkin,4-1-4-1,4-2-3-1,Ömer Tolga Güldibi,Eyupspor
+2024-09-22,20:00,Matchweek 6,Sun,Away,L,1,2,Beşiktaş,38,Caner Erkin,4-1-4-1,3-4-3,Zorbay Küçük,Eyupspor
+2024-09-29,16:00,Matchweek 7,Sun,Home,W,3,2,Gaziantep FK,63,Caner Erkin,4-5-1,4-4-1-1,Arda Kardeşler,Eyupspor
+2024-10-06,13:30,Matchweek 8,Sun,Away,L,1,2,Konyaspor,71,Caner Erkin,4-2-3-1,4-4-2,Erkan Özdamar,Eyupspor
+2024-10-19,19:00,Matchweek 9,Sat,Home,W,1,0,Göztepe,53,Luccas Claro,4-2-3-1,3-4-1-2,Turgut Doman,Eyupspor
+2024-10-28,17:00,Matchweek 10,Mon,Away,D,1,1,Başakşehir,36,Caner Erkin,4-1-4-1,4-2-3-1,Abdullah Taşkınsoy,Eyupspor
+2024-11-03,16:00,Matchweek 11,Sun,Home,W,2,0,Hatayspor,53,Luccas Claro,4-1-4-1,4-2-3-1,Yasin Kol,Eyupspor
+2024-11-09,19:00,Matchweek 12,Sat,Away,W,1,0,Adana Demirspor,56,Ilter Tashkin,4-2-3-1,4-2-3-1,Direnç Tonusluoğlu,Eyupspor
+2024-11-23,13:30,Matchweek 13,Sat,Home,L,1,2,Rizespor,47,Ilter Tashkin,4-2-3-1,4-2-3-1,Ali Şansalan,Eyupspor
+2024-12-01,19:00,Matchweek 14,Sun,Away,D,2,2,Galatasaray,34,Caner Erkin,4-1-4-1,3-4-1-2,Oğuzhan Çakir,Eyupspor
+2024-12-08,13:30,Matchweek 15,Sun,Home,W,3,0,Samsunspor,58,Caner Erkin,4-4-2,4-2-3-1,Atilla Karaoğlan,Eyupspor
+2024-12-13,20:00,Matchweek 16,Fri,Away,L,0,2,Kasımpaşa,54,Caner Erkin,4-1-4-1,4-1-4-1,Halil Umut Meler,Eyupspor
+2024-12-20,20:00,Matchweek 17,Fri,Home,D,1,1,Fenerbahçe,42,Caner Erkin,4-1-4-1,4-2-3-1,Emre Kargın,Eyupspor
+2025-01-04,16:00,Matchweek 18,Sat,Away,W,4,1,Antalyaspor,48,Caner Erkin,4-2-3-1,4-2-3-1,Muhammetali Metoğlu,Eyupspor
+2025-01-19,19:00,Matchweek 20,Sun,Home,W,3,0,Alanyaspor,61,Luccas Claro,4-2-3-1,4-2-3-1,Yasin Kol,Eyupspor
+2025-01-26,16:00,Matchweek 21,Sun,Away,W,1,0,BB Bodrumspor,46,Luccas Claro,4-2-3-1,4-3-3,Ozan Ergün,Eyupspor
+2025-01-31,20:00,Matchweek 22,Fri,Home,W,1,0,Sivasspor,65,Caner Erkin,4-2-3-1,4-3-3,Atilla Karaoğlan,Eyupspor
+2025-02-10,20:00,Matchweek 23,Mon,Away,L,0,1,Trabzonspor,49,Luccas Claro,4-1-4-1,4-2-3-1,Mehmet Türkmen,Eyupspor
+2025-02-16,16:00,Matchweek 24,Sun,Home,D,1,1,Kayserispor,61,Luccas Claro,4-1-4-1,4-1-4-1,Direnç Tonusluoğlu,Eyupspor
+2025-02-21,20:00,Matchweek 25,Fri,Home,L,1,3,Beşiktaş,46,Caner Erkin,4-1-4-1,4-2-3-1,Muhammetali Metoğlu,Eyupspor
+2025-03-03,16:00,Matchweek 26,Mon,Away,L,1,3,Gaziantep FK,49,Luccas Claro,4-1-4-1,3-5-2,Alper Akarsu,Eyupspor
+2025-03-09,16:00,Matchweek 27,Sun,Home,W,2,1,Konyaspor,48,Luccas Claro,4-1-4-1,4-1-4-1,Atilla Karaoğlan,Eyupspor
+2025-03-16,16:00,Matchweek 28,Sun,Away,D,1,1,Göztepe,54,Luccas Claro,4-1-4-1,3-4-1-2,Yasin Kol,Eyupspor
+2025-03-31,20:00,Matchweek 29,Mon,Home,L,1,3,Başakşehir,51,Luccas Claro,4-1-4-1,4-2-3-1,Arda Kardeşler,Eyupspor
+2025-04-06,16:00,Matchweek 30,Sun,Away,W,1,0,Hatayspor,60,Luccas Claro,4-1-4-1,4-2-3-1,Burak Pakkan,Eyupspor
+2025-04-14,20:00,Matchweek 31,Mon,Home,W,6,0,Adana Demirspor,59,Caner Erkin,4-1-4-1,4-2-3-1,Alper Akarsu,Eyupspor
+2025-04-20,16:00,Matchweek 32,Sun,Away,L,0,1,Rizespor,64,Luccas Claro,4-1-4-1,4-2-3-1,Umit Öztürk,Eyupspor
+2025-04-27,19:00,Matchweek 33,Sun,Home,L,1,5,Galatasaray,50,Luccas Claro,4-1-4-1,4-2-3-1,Çağdaş Altay,Eyupspor
+2025-05-04,16:00,Matchweek 34,Sun,Away,L,0,3,Samsunspor,64,Luccas Claro,4-2-3-1,4-2-3-1,Muhammetali Metoğlu,Eyupspor
+2025-05-10,16:00,Matchweek 35,Sat,Home,L,0,3,Kasımpaşa,51,Halil Akbunar,4-1-4-1,4-1-4-1,Adnan Deniz Kayatepe,Eyupspor
+2025-05-18,19:00,Matchweek 36,Sun,Away,L,1,2,Fenerbahçe,61,Luccas Claro,4-1-4-1,3-4-1-2,Ozan Ergün,Eyupspor
+2025-05-24,16:00,Matchweek 37,Sat,Home,W,2,1,Antalyaspor,59,Caner Erkin,4-1-4-1,3-4-3,Oğuzhan Aksu,Eyupspor
+2024-08-11,19:15,Matchweek 1,Sun,Home,D,0,0,Trabzonspor,32,Uğur Çiftçi,5-4-1,4-1-4-1,Cihan Aydın,Sivasspor
+2024-08-17,19:15,Matchweek 2,Sat,Away,W,2,1,Kayserispor,33,Uğur Çiftçi,5-4-1,4-2-3-1,Turgut Doman,Sivasspor
+2024-08-24,19:15,Matchweek 3,Sat,Home,L,0,1,Eyüpspor,46,Rey Manaj,4-2-3-1,4-1-4-1,Zorbay Küçük,Sivasspor
+2024-09-01,21:45,Matchweek 4,Sun,Away,L,0,2,Beşiktaş,33,Uğur Çiftçi,5-4-1,4-2-3-1,Direnç Tonusluoğlu,Sivasspor
+2024-09-14,17:00,Matchweek 5,Sat,Home,W,3,2,Gaziantep FK,47,Uğur Çiftçi,4-2-3-1,4-1-4-1,Muhammetali Metoğlu,Sivasspor
+2024-09-21,17:00,Matchweek 6,Sat,Away,D,0,0,Konyaspor,46,Uğur Çiftçi,4-2-3-1,4-2-3-1,Yasin Kol,Sivasspor
+2024-09-27,20:00,Matchweek 7,Fri,Home,L,1,2,Başakşehir,53,Uğur Çiftçi,4-5-1,4-1-4-1,Çağdaş Altay,Sivasspor
+2024-10-05,16:00,Matchweek 8,Sat,Away,L,2,3,Göztepe,43,Uğur Çiftçi,3-4-3,3-5-2,Ali Şansalan,Sivasspor
+2024-10-20,13:30,Matchweek 9,Sun,Home,W,3,2,Hatayspor,42,Uğur Çiftçi,4-2-3-1,4-1-4-1,Mehmet Türkmen,Sivasspor
+2024-10-25,20:00,Matchweek 10,Fri,Away,W,4,2,Adana Demirspor,44,Uğur Çiftçi,4-5-1,4-2-3-1,Atilla Karaoğlan,Sivasspor
+2024-11-02,13:30,Matchweek 11,Sat,Home,W,2,1,Rizespor,39,Uğur Çiftçi,4-1-4-1,4-2-3-1,Cihan Aydın,Sivasspor
+2024-11-10,19:00,Matchweek 12,Sun,Away,L,0,4,Fenerbahçe,45,Bengali-Fodé Koita,4-1-4-1,4-2-3-1,Kadir Sağlam,Sivasspor
+2024-11-24,13:30,Matchweek 13,Sun,Home,D,0,0,Kasımpaşa,34,Uğur Çiftçi,4-1-4-1,4-1-4-1,Burak Pakkan,Sivasspor
+2024-11-29,20:00,Matchweek 14,Fri,Away,L,1,2,Antalyaspor,43,Uğur Çiftçi,4-4-1-1,4-2-3-1,Yasin Kol,Sivasspor
+2024-12-08,16:00,Matchweek 15,Sun,Home,L,2,3,Galatasaray,49,Uğur Çiftçi,5-4-1,4-2-3-1,Turgut Doman,Sivasspor
+2024-12-13,20:00,Matchweek 16,Fri,Away,L,0,2,BB Bodrumspor,56,Uğur Çiftçi,4-1-4-1,4-2-3-1,Cihan Aydın,Sivasspor
+2024-12-21,16:00,Matchweek 17,Sat,Home,D,0,0,Samsunspor,46,Uğur Çiftçi,4-2-3-1,4-2-3-1,Ali Şansalan,Sivasspor
+2025-01-12,13:30,Matchweek 19,Sun,Home,D,1,1,Alanyaspor,46,Uğur Çiftçi,4-2-3-1,4-2-3-1,Muhammetali Metoğlu,Sivasspor
+2025-01-20,20:00,Matchweek 20,Mon,Away,L,0,4,Trabzonspor,47,Uğur Çiftçi,4-2-3-1,4-2-3-1,Zorbay Küçük,Sivasspor
+2025-01-25,13:30,Matchweek 21,Sat,Home,W,5,2,Kayserispor,57,Uğur Çiftçi,4-3-3,4-2-3-1,Burak Pakkan,Sivasspor
+2025-01-31,20:00,Matchweek 22,Fri,Away,L,0,1,Eyüpspor,35,Ziya Erdal,4-3-3,4-2-3-1,Atilla Karaoğlan,Sivasspor
+2025-02-08,19:00,Matchweek 23,Sat,Home,L,0,2,Beşiktaş,51,Ziya Erdal,4-3-3,4-2-3-1,Ali Şansalan,Sivasspor
+2025-02-15,13:30,Matchweek 24,Sat,Away,L,1,2,Gaziantep FK,45,Uğur Çiftçi,4-2-3-1,3-1-4-2,Ozan Ergün,Sivasspor
+2025-02-22,13:30,Matchweek 25,Sat,Home,D,1,1,Konyaspor,54,Ziya Erdal,4-2-3-1,4-1-4-1,Zorbay Küçük,Sivasspor
+2025-03-03,20:30,Matchweek 26,Mon,Away,L,0,1,Başakşehir,38,Uğur Çiftçi,3-5-2,3-1-4-2,Muhammetali Metoğlu,Sivasspor
+2025-03-09,13:30,Matchweek 27,Sun,Home,W,3,1,Göztepe,64,Uğur Çiftçi,4-2-3-1,3-4-1-2,Burak Pakkan,Sivasspor
+2025-03-16,16:00,Matchweek 28,Sun,Away,L,2,3,Hatayspor,48,Uğur Çiftçi,4-2-3-1,4-2-3-1,Çağdaş Altay,Sivasspor
+2025-03-29,13:30,Matchweek 29,Sat,Home,W,5,1,Adana Demirspor,44,Uğur Çiftçi,4-3-3,4-2-3-1,Ozan Ergün,Sivasspor
+2025-04-05,13:30,Matchweek 30,Sat,Away,D,1,1,Rizespor,53,Uğur Çiftçi,4-1-4-1,3-4-1-2,Oğuzhan Çakir,Sivasspor
+2025-04-13,19:00,Matchweek 31,Sun,Home,L,1,3,Fenerbahçe,45,Uğur Çiftçi,4-3-3,3-4-3,Yasin Kol,Sivasspor
+2025-04-19,13:30,Matchweek 32,Sat,Away,L,1,3,Kasımpaşa,49,Uğur Çiftçi,4-1-4-1,4-1-4-1,Ali Şansalan,Sivasspor
+2025-04-26,16:00,Matchweek 33,Sat,Home,W,2,0,Antalyaspor,44,Uğur Çiftçi,4-1-4-1,4-2-3-1,Burak Pakkan,Sivasspor
+2025-05-03,19:00,Matchweek 34,Sat,Away,L,1,4,Galatasaray,28,Ziya Erdal,4-5-1,4-4-1-1,Ozan Ergün,Sivasspor
+2025-05-11,16:00,Matchweek 35,Sun,Home,D,0,0,BB Bodrumspor,62,Uğur Çiftçi,4-1-4-1,4-3-1-2,Umit Öztürk,Sivasspor
+2025-05-18,19:00,Matchweek 36,Sun,Away,L,0,1,Samsunspor,41,Uğur Çiftçi,4-1-4-1,4-2-3-1,Halil Umut Meler,Sivasspor
+2025-05-31,19:00,Matchweek 38,Sat,Away,L,0,2,Alanyaspor,35,Ziya Erdal,4-1-4-1,3-4-3,Kadir Sağlam,Sivasspor
+2024-08-11,19:15,Matchweek 1,Sun,Away,D,0,0,Sivasspor,68,Uğurcan Çakır,4-1-4-1,5-4-1,Cihan Aydın,Trabzonspor
+2024-09-01,19:15,Matchweek 4,Sun,Away,D,0,0,Eyüpspor,53,Uğurcan Çakır,4-2-3-1,4-3-3,Atilla Karaoğlan,Trabzonspor
+2024-09-15,20:00,Matchweek 5,Sun,Home,D,1,1,Beşiktaş,25,Uğurcan Çakır,4-2-3-1,4-2-3-1,Ali Şansalan,Trabzonspor
+2024-09-19,20:00,Matchweek 3,Thu,Home,D,2,2,Kayserispor,66,Uğurcan Çakır,4-2-3-1,4-3-2-1,Mehmet Türkmen,Trabzonspor
+2024-09-23,20:00,Matchweek 6,Mon,Away,D,0,0,Gaziantep FK,64,Uğurcan Çakır,4-2-3-1,4-1-4-1,Volkan Bayarslan,Trabzonspor
+2024-09-29,16:00,Matchweek 7,Sun,Home,W,3,2,Konyaspor,66,Uğurcan Çakır,4-1-4-1,4-2-3-1,Halil Umut Meler,Trabzonspor
+2024-10-05,19:00,Matchweek 8,Sat,Away,D,1,1,Hatayspor,62,Uğurcan Çakır,4-1-4-1,4-2-3-1,Kadir Sağlam,Trabzonspor
+2024-10-19,16:00,Matchweek 9,Sat,Home,W,1,0,Başakşehir,59,Uğurcan Çakır,4-2-3-1,4-3-3,Zorbay Küçük,Trabzonspor
+2024-10-26,19:00,Matchweek 10,Sat,Away,L,1,2,Göztepe,70,Uğurcan Çakır,4-2-3-1,3-5-2,Cihan Aydın,Trabzonspor
+2024-11-03,19:00,Matchweek 11,Sun,Home,L,2,3,Fenerbahçe,48,Uğurcan Çakır,4-2-3-1,4-2-3-1,Oğuzhan Çakir,Trabzonspor
+2024-11-09,19:00,Matchweek 12,Sat,Away,L,1,3,Rizespor,49,Uğurcan Çakır,4-2-3-1,4-2-3-1,Zorbay Küçük,Trabzonspor
+2024-11-25,20:00,Matchweek 13,Mon,Home,W,5,0,Adana Demirspor,60,Uğurcan Çakır,4-2-3-1,4-2-3-1,Mehmet Türkmen,Trabzonspor
+2024-11-30,19:00,Matchweek 14,Sat,Away,L,1,2,Alanyaspor,52,Uğurcan Çakır,4-2-3-1,4-2-3-1,Burak Pakkan,Trabzonspor
+2024-12-06,20:00,Matchweek 15,Fri,Home,D,2,2,Kasımpaşa,64,Uğurcan Çakır,4-2-3-1,4-1-4-1,Zorbay Küçük,Trabzonspor
+2024-12-16,21:00,Matchweek 16,Mon,Away,L,3,4,Galatasaray,42,Uğurcan Çakır,4-2-3-1,4-2-3-1,Kadir Sağlam,Trabzonspor
+2024-12-22,19:00,Matchweek 17,Sun,Home,W,1,0,BB Bodrumspor,75,Uğurcan Çakır,4-2-3-1,4-2-3-1,Ozan Ergün,Trabzonspor
+2025-01-04,20:00,Matchweek 18,Sat,Away,L,1,2,Samsunspor,65,Uğurcan Çakır,4-2-3-1,4-2-3-1,Mehmet Türkmen,Trabzonspor
+2025-01-12,16:00,Matchweek 19,Sun,Home,W,5,0,Antalyaspor,49,Uğurcan Çakır,4-2-3-1,4-2-3-1,Cihan Aydın,Trabzonspor
+2025-01-20,20:00,Matchweek 20,Mon,Home,W,4,0,Sivasspor,53,Uğurcan Çakır,4-2-3-1,4-2-3-1,Zorbay Küçük,Trabzonspor
+2025-02-01,16:00,Matchweek 22,Sat,Away,D,0,0,Kayserispor,64,Uğurcan Çakır,4-2-3-1,4-2-3-1,Ali Şansalan,Trabzonspor
+2025-02-10,20:00,Matchweek 23,Mon,Home,W,1,0,Eyüpspor,51,Uğurcan Çakır,4-2-3-1,4-1-4-1,Mehmet Türkmen,Trabzonspor
+2025-02-15,19:00,Matchweek 24,Sat,Away,L,1,2,Beşiktaş,51,Uğurcan Çakır,4-2-3-1,4-2-3-1,Cihan Aydın,Trabzonspor
+2025-02-23,19:00,Matchweek 25,Sun,Home,W,3,2,Gaziantep FK,52,Uğurcan Çakır,4-2-3-1,4-2-3-1,Atilla Karaoğlan,Trabzonspor
+2025-03-03,16:00,Matchweek 26,Mon,Away,L,0,1,Konyaspor,62,Uğurcan Çakır,4-2-3-1,4-1-4-1,Ozan Ergün,Trabzonspor
+2025-03-08,20:30,Matchweek 27,Sat,Home,L,1,2,Hatayspor,61,Uğurcan Çakır,4-2-3-1,4-2-3-1,Alper Akarsu,Trabzonspor
+2025-03-15,20:30,Matchweek 28,Sat,Away,W,3,0,Başakşehir,46,Uğurcan Çakır,4-2-3-1,3-4-3,Mehmet Türkmen,Trabzonspor
+2025-03-29,16:00,Matchweek 29,Sat,Home,D,1,1,Göztepe,67,Uğurcan Çakır,4-2-3-1,3-4-1-2,Ali Şansalan,Trabzonspor
+2025-04-06,19:00,Matchweek 30,Sun,Away,L,1,4,Fenerbahçe,49,Uğurcan Çakır,5-4-1,4-2-3-1,Mehmet Türkmen,Trabzonspor
+2025-04-13,19:00,Matchweek 31,Sun,Home,W,2,0,Rizespor,69,Uğurcan Çakır,4-2-3-1,4-2-3-1,Çağdaş Altay,Trabzonspor
+2025-04-19,16:00,Matchweek 32,Sat,Away,W,1,0,Adana Demirspor,63,Uğurcan Çakır,4-2-3-1,5-3-2,Abdullah Taşkınsoy,Trabzonspor
+2025-04-27,16:00,Matchweek 33,Sun,Home,W,4,3,Alanyaspor,49,Uğurcan Çakır,4-1-4-1,3-4-3,Ali Şansalan,Trabzonspor
+2025-05-05,20:00,Matchweek 34,Mon,Away,D,1,1,Kasımpaşa,47,Okay Yokuşlu,4-2-3-1,4-1-4-1,Halil Umut Meler,Trabzonspor
+2025-05-10,19:00,Matchweek 35,Sat,Home,L,0,2,Galatasaray,42,Uğurcan Çakır,4-2-3-1,4-2-3-1,Atilla Karaoğlan,Trabzonspor
+2025-05-18,19:00,Matchweek 36,Sun,Away,D,1,1,BB Bodrumspor,66,Anthony Nwakaeme,4-2-3-1,5-3-2,Çağdaş Altay,Trabzonspor
+2025-05-25,19:00,Matchweek 37,Sun,Home,D,2,2,Samsunspor,63,Anthony Nwakaeme,4-4-2,4-2-3-1,Ozan Ergün,Trabzonspor
+2025-05-30,20:00,Matchweek 38,Fri,Away,W,2,0,Antalyaspor,54,Okay Yokuşlu,3-5-2,4-1-4-1,Ali Yılmaz,Trabzonspor
+2024-08-17,19:15,Matchweek 2,Sat,Home,L,1,2,Sivasspor,68,Gökhan Sazdağı,4-2-3-1,5-4-1,Turgut Doman,Kayserispor
+2024-08-31,19:15,Matchweek 4,Sat,Away,D,0,0,Konyaspor,52,Gökhan Sazdağı,4-2-3-1,4-2-3-1,Emre Kargın,Kayserispor
+2024-09-15,17:00,Matchweek 5,Sun,Home,D,2,2,Eyüpspor,60,Gökhan Sazdağı,4-2-3-1,4-1-4-1,Ömer Tolga Güldibi,Kayserispor
+2024-09-19,20:00,Matchweek 3,Thu,Away,D,2,2,Trabzonspor,34,Gökhan Sazdağı,4-3-2-1,4-2-3-1,Mehmet Türkmen,Kayserispor
+2024-09-23,20:00,Matchweek 6,Mon,Away,L,0,3,Göztepe,63,Dimitrios Kolovetsios,4-2-3-1,3-4-1-2,Ozan Ergün,Kayserispor
+2024-09-30,20:00,Matchweek 7,Mon,Home,L,0,3,Beşiktaş,48,Gökhan Sazdağı,4-1-4-1,4-2-3-1,Atilla Karaoğlan,Kayserispor
+2024-10-05,19:00,Matchweek 8,Sat,Away,D,1,1,Başakşehir,38,Gökhan Sazdağı,4-2-3-1,4-1-4-1,Yasin Kol,Kayserispor
+2024-10-19,13:30,Matchweek 9,Sat,Home,D,2,2,Gaziantep FK,61,Gökhan Sazdağı,4-2-3-1,4-1-4-1,Halil Umut Meler,Kayserispor
+2024-10-26,13:30,Matchweek 10,Sat,Away,W,1,0,Hatayspor,46,Gökhan Sazdağı,5-3-2,4-1-4-1,Zorbay Küçük,Kayserispor
+2024-11-02,16:00,Matchweek 11,Sat,Home,D,0,0,Adana Demirspor,59,Gökhan Sazdağı,3-4-3,4-1-4-1,Muhammetali Metoğlu,Kayserispor
+2024-11-08,20:00,Matchweek 12,Fri,Away,W,2,1,Kasımpaşa,32,Dimitrios Kolovetsios,5-3-2,4-1-4-1,Mehmet Türkmen,Kayserispor
+2024-11-23,16:00,Matchweek 13,Sat,Home,L,2,6,Fenerbahçe,49,Gökhan Sazdağı,5-3-2,4-2-3-1,Direnç Tonusluoğlu,Kayserispor
+2024-12-01,16:00,Matchweek 14,Sun,Away,L,0,3,Rizespor,46,Dimitrios Kolovetsios,5-3-2,4-2-3-1,Emre Kargın,Kayserispor
+2024-12-08,16:00,Matchweek 15,Sun,Home,W,2,0,Alanyaspor,39,Dimitrios Kolovetsios,4-2-3-1,4-2-3-1,Ozan Ergün,Kayserispor
+2024-12-15,16:00,Matchweek 16,Sun,Away,L,0,2,Antalyaspor,49,Gökhan Sazdağı,4-5-1,4-2-3-1,Ali Şansalan,Kayserispor
+2024-12-22,16:00,Matchweek 17,Sun,Home,L,1,5,Galatasaray,50,Gökhan Sazdağı,4-2-3-1,4-2-3-1,Mehmet Türkmen,Kayserispor
+2025-01-05,16:00,Matchweek 18,Sun,Away,D,1,1,BB Bodrumspor,49,Dimitrios Kolovetsios,4-2-3-1,4-3-3,Yasin Kol,Kayserispor
+2025-01-11,13:30,Matchweek 19,Sat,Home,L,0,1,Samsunspor,61,Dimitrios Kolovetsios,4-2-3-1,4-2-3-1,Zorbay Küçük,Kayserispor
+2025-01-25,13:30,Matchweek 21,Sat,Away,L,2,5,Sivasspor,43,Dimitrios Kolovetsios,4-2-3-1,4-3-3,Burak Pakkan,Kayserispor
+2025-02-01,16:00,Matchweek 22,Sat,Home,D,0,0,Trabzonspor,36,Dimitrios Kolovetsios,4-2-3-1,4-2-3-1,Ali Şansalan,Kayserispor
+2025-02-08,16:00,Matchweek 23,Sat,Home,W,3,2,Konyaspor,42,Dimitrios Kolovetsios,4-2-3-1,4-2-3-1,Çağdaş Altay,Kayserispor
+2025-02-16,16:00,Matchweek 24,Sun,Away,D,1,1,Eyüpspor,39,Gökhan Sazdağı,4-1-4-1,4-1-4-1,Direnç Tonusluoğlu,Kayserispor
+2025-02-23,13:30,Matchweek 25,Sun,Home,W,1,0,Göztepe,50,Dimitrios Kolovetsios,4-2-3-1,3-4-3,Cihan Aydın,Kayserispor
+2025-03-01,20:30,Matchweek 26,Sat,Away,L,0,2,Beşiktaş,52,Dimitrios Kolovetsios,4-2-3-1,4-2-3-1,Halil Umut Meler,Kayserispor
+2025-03-08,13:30,Matchweek 27,Sat,Home,W,3,1,Başakşehir,39,Dimitrios Kolovetsios,4-2-3-1,4-1-4-1,Ali Şansalan,Kayserispor
+2025-03-15,13:30,Matchweek 28,Sat,Away,L,0,1,Gaziantep FK,58,Miguel Filipe Nunes Cardoso,4-2-3-1,4-3-3,Arda Kardeşler,Kayserispor
+2025-03-28,16:00,Matchweek 29,Fri,Home,W,5,0,Hatayspor,44,Gökhan Sazdağı,4-2-3-1,4-2-3-1,Batuhan Kolak,Kayserispor
+2025-04-04,20:00,Matchweek 30,Fri,Away,W,2,0,Adana Demirspor,54,Dimitrios Kolovetsios,4-2-3-1,5-3-2,Direnç Tonusluoğlu,Kayserispor
+2025-04-13,16:00,Matchweek 31,Sun,Home,W,1,0,Kasımpaşa,48,Dimitrios Kolovetsios,4-2-3-1,3-1-4-2,Abdullah Taşkınsoy,Kayserispor
+2025-04-20,19:00,Matchweek 32,Sun,Away,D,3,3,Fenerbahçe,28,Gökhan Sazdağı,5-4-1,4-2-3-1,Oğuzhan Çakir,Kayserispor
+2025-04-27,19:00,Matchweek 33,Sun,Home,W,1,0,Rizespor,48,Gökhan Sazdağı,4-2-3-1,4-4-2,Atilla Karaoğlan,Kayserispor
+2025-05-03,16:00,Matchweek 34,Sat,Away,D,1,1,Alanyaspor,44,Gökhan Sazdağı,4-1-4-1,3-4-3,Umit Öztürk,Kayserispor
+2025-05-12,20:00,Matchweek 35,Mon,Home,W,3,1,Antalyaspor,50,Gökhan Sazdağı,4-2-3-1,4-2-3-1,Arda Kardeşler,Kayserispor
+2025-05-18,19:00,Matchweek 36,Sun,Away,L,0,3,Galatasaray,41,Gökhan Sazdağı,4-2-3-1,4-2-3-1,Ali Şansalan,Kayserispor
+2025-05-25,19:00,Matchweek 37,Sun,Home,D,1,1,BB Bodrumspor,56,Gökhan Sazdağı,4-1-4-1,4-2-3-1,Kadir Sağlam,Kayserispor
+2025-06-01,19:00,Matchweek 38,Sun,Away,L,1,2,Samsunspor,27,Dimitrios Kolovetsios,4-1-4-1,4-1-4-1,Atilla Karaoğlan,Kayserispor
+2024-08-10,21:45,Matchweek 1,Sat,Away,D,0,0,Antalyaspor,37,Yalçın Kayan,5-3-2,3-4-3,Zorbay Küçük,Goztepe
+2024-08-17,21:45,Matchweek 2,Sat,Home,D,2,2,Fenerbahçe,45,Arda Özçimen,5-3-2,4-2-2-2,Kadir Sağlam,Goztepe
+2024-08-23,21:00,Matchweek 3,Fri,Away,D,1,1,Alanyaspor,32,Mateusz Lis,5-3-2,4-2-3-1,Muhammetali Metoğlu,Goztepe
+2024-08-31,21:45,Matchweek 4,Sat,Home,W,2,0,BB Bodrumspor,49,Mateusz Lis,3-4-1-2,4-1-4-1,Abdullah Taşkınsoy,Goztepe
+2024-09-23,20:00,Matchweek 6,Mon,Home,W,3,0,Kayserispor,37,Mateusz Lis,3-4-1-2,4-2-3-1,Ozan Ergün,Goztepe
+2024-09-28,16:00,Matchweek 7,Sat,Away,L,3,4,Samsunspor,30,Mateusz Lis,3-5-2,4-3-3,Mehmet Türkmen,Goztepe
+2024-10-05,16:00,Matchweek 8,Sat,Home,W,3,2,Sivasspor,58,İsmail Köybaşı,3-5-2,3-4-3,Ali Şansalan,Goztepe
+2024-10-19,19:00,Matchweek 9,Sat,Away,L,0,1,Eyüpspor,47,Mateusz Lis,3-4-1-2,4-2-3-1,Turgut Doman,Goztepe
+2024-10-26,19:00,Matchweek 10,Sat,Home,W,2,1,Trabzonspor,30,Mateusz Lis,3-5-2,4-2-3-1,Cihan Aydın,Goztepe
+2024-11-01,20:00,Matchweek 11,Fri,Away,L,1,2,Gaziantep FK,47,Mateusz Lis,3-4-1-2,3-1-4-2,Kadir Sağlam,Goztepe
+2024-11-10,13:30,Matchweek 12,Sun,Home,W,2,0,Konyaspor,50,Mateusz Lis,3-4-1-2,4-2-3-1,Muhammetali Metoğlu,Goztepe
+2024-11-24,19:00,Matchweek 13,Sun,Away,W,4,2,Beşiktaş,37,İsmail Köybaşı,5-3-2,3-4-3,Alper Akarsu,Goztepe
+2024-11-30,19:00,Matchweek 14,Sat,Away,L,1,4,Başakşehir,44,İsmail Köybaşı,3-4-1-2,4-1-4-1,Çağdaş Altay,Goztepe
+2024-12-07,16:00,Matchweek 15,Sat,Home,W,3,1,Adana Demirspor,46,Mateusz Lis,3-4-1-2,4-2-3-1,Ali Şansalan,Goztepe
+2024-12-15,13:30,Matchweek 16,Sun,Away,D,1,1,Hatayspor,37,Mateusz Lis,3-4-1-2,4-2-3-1,Atilla Karaoğlan,Goztepe
+2024-12-22,16:00,Matchweek 17,Sun,Home,W,3,0,Rizespor,38,Mateusz Lis,3-4-1-2,4-2-3-1,Zorbay Küçük,Goztepe
+2025-01-04,19:00,Matchweek 18,Sat,Away,L,1,2,Galatasaray,41,Mateusz Lis,3-4-1-2,4-2-3-1,Alper Akarsu,Goztepe
+2025-01-13,20:00,Matchweek 19,Mon,Home,W,5,0,Kasımpaşa,49,Mateusz Lis,3-4-1-2,4-1-4-1,Umit Öztürk,Goztepe
+2025-01-19,13:30,Matchweek 20,Sun,Home,W,1,0,Antalyaspor,42,Mateusz Lis,3-4-1-2,4-1-4-1,Çağdaş Altay,Goztepe
+2025-01-26,19:00,Matchweek 21,Sun,Away,L,2,3,Fenerbahçe,41,Mateusz Lis,3-4-1-2,3-4-1-2,Atilla Karaoğlan,Goztepe
+2025-02-02,16:00,Matchweek 22,Sun,Home,L,0,1,Alanyaspor,57,Mateusz Lis,3-4-1-2,4-3-3,Arda Kardeşler,Goztepe
+2025-02-10,20:00,Matchweek 23,Mon,Away,D,0,0,BB Bodrumspor,57,Mateusz Lis,3-4-3,4-2-3-1,Yasin Kol,Goztepe
+2025-02-23,13:30,Matchweek 25,Sun,Away,L,0,1,Kayserispor,50,Mateusz Lis,3-4-3,4-2-3-1,Cihan Aydın,Goztepe
+2025-03-03,20:30,Matchweek 26,Mon,Home,D,2,2,Samsunspor,41,Mateusz Lis,3-4-1-2,4-2-3-1,Oğuzhan Çakir,Goztepe
+2025-03-09,13:30,Matchweek 27,Sun,Away,L,1,3,Sivasspor,36,İsmail Köybaşı,3-4-1-2,4-2-3-1,Burak Pakkan,Goztepe
+2025-03-16,16:00,Matchweek 28,Sun,Home,D,1,1,Eyüpspor,46,İsmail Köybaşı,3-4-1-2,4-1-4-1,Yasin Kol,Goztepe
+2025-03-29,16:00,Matchweek 29,Sat,Away,D,1,1,Trabzonspor,33,Mateusz Lis,3-4-1-2,4-2-3-1,Ali Şansalan,Goztepe
+2025-04-07,20:00,Matchweek 30,Mon,Home,D,1,1,Gaziantep FK,59,İsmail Köybaşı,3-4-1-2,3-4-1-2,Adnan Deniz Kayatepe,Goztepe
+2025-04-12,16:00,Matchweek 31,Sat,Away,L,0,1,Konyaspor,59,İsmail Köybaşı,3-4-1-2,3-3-3-1,Umit Öztürk,Goztepe
+2025-04-19,19:00,Matchweek 32,Sat,Home,D,1,1,Beşiktaş,44,İsmail Köybaşı,3-4-1-2,4-1-4-1,Ozan Ergün,Goztepe
+2025-04-28,20:00,Matchweek 33,Mon,Home,W,4,1,Başakşehir,42,İsmail Köybaşı,3-4-1-2,4-3-3,Kadir Sağlam,Goztepe
+2025-05-04,19:00,Matchweek 34,Sun,Away,W,2,1,Adana Demirspor,45,Mateusz Lis,3-4-1-2,5-3-2,Batuhan Kolak,Goztepe
+2025-05-11,19:00,Matchweek 35,Sun,Home,D,1,1,Hatayspor,63,Ahmed Ildiz,3-4-1-2,5-3-2,Abdullah Taşkınsoy,Goztepe
+2025-05-18,19:00,Matchweek 36,Sun,Away,L,3,6,Rizespor,57,Ahmed Ildiz,3-4-1-2,4-2-3-1,Oğuzhan Çakir,Goztepe
+2025-05-24,19:00,Matchweek 37,Sat,Home,L,0,2,Galatasaray,36,Ahmed Ildiz,3-4-1-2,4-3-3,Batuhan Kolak,Goztepe
+2025-05-30,20:00,Matchweek 38,Fri,Away,W,2,1,Kasımpaşa,33,Mateusz Lis,3-4-1-2,3-5-2,Sarper Barış Saka,Goztepe
+2024-08-12,21:00,Matchweek 1,Mon,Away,D,1,1,Rizespor,41,Léo Duarte,4-2-3-1,4-2-3-1,Direnç Tonusluoğlu,Istanbul
+2024-08-18,19:15,Matchweek 2,Sun,Home,W,4,2,Alanyaspor,47,Ömer Ali Şahiner,4-1-4-1,4-2-3-1,Arda Kardeşler,Istanbul
+2024-09-01,19:15,Matchweek 4,Sun,Home,W,5,2,Antalyaspor,55,Deniz Turuc,4-1-4-1,4-2-3-1,Oğuzhan Çakir,Istanbul
+2024-09-14,20:00,Matchweek 5,Sat,Away,W,1,0,BB Bodrumspor,64,Deniz Turuc,4-1-4-1,4-4-2,Zorbay Küçük,Istanbul
+2024-09-18,20:00,Matchweek 3,Wed,Away,L,0,2,Samsunspor,64,Léo Duarte,4-1-4-1,4-2-3-1,Direnç Tonusluoğlu,Istanbul
+2024-09-27,20:00,Matchweek 7,Fri,Away,W,2,1,Sivasspor,48,Deniz Turuc,4-1-4-1,4-5-1,Çağdaş Altay,Istanbul
+2024-10-05,19:00,Matchweek 8,Sat,Home,D,1,1,Kayserispor,62,Deniz Turuc,4-1-4-1,4-2-3-1,Yasin Kol,Istanbul
+2024-10-19,16:00,Matchweek 9,Sat,Away,L,0,1,Trabzonspor,41,Ömer Ali Şahiner,4-3-3,4-2-3-1,Zorbay Küçük,Istanbul
+2024-10-28,17:00,Matchweek 10,Mon,Home,D,1,1,Eyüpspor,64,Ömer Ali Şahiner,4-2-3-1,4-1-4-1,Abdullah Taşkınsoy,Istanbul
+2024-11-03,13:30,Matchweek 11,Sun,Away,L,2,3,Konyaspor,61,Ömer Ali Şahiner,4-3-3,4-2-3-1,Emre Kargın,Istanbul
+2024-11-10,19:00,Matchweek 12,Sun,Home,D,0,0,Beşiktaş,39,Ömer Ali Şahiner,4-1-4-1,4-2-3-1,Turgut Doman,Istanbul
+2024-11-23,16:00,Matchweek 13,Sat,Away,L,0,3,Gaziantep FK,59,Léo Duarte,4-3-3,4-1-3-2,Ozan Ergün,Istanbul
+2024-11-30,19:00,Matchweek 14,Sat,Home,W,4,1,Göztepe,56,Léo Duarte,4-1-4-1,3-4-1-2,Çağdaş Altay,Istanbul
+2024-12-08,19:00,Matchweek 15,Sun,Home,W,3,0,Hatayspor,51,Léo Duarte,4-1-4-1,4-2-3-1,Emre Kargın,Istanbul
+2024-12-15,19:00,Matchweek 16,Sun,Away,L,1,3,Fenerbahçe,37,Léo Duarte,4-1-4-1,4-2-3-1,Ozan Ergün,Istanbul
+2024-12-23,20:00,Matchweek 17,Mon,Home,D,2,2,Kasımpaşa,49,Léo Duarte,4-3-3,4-1-4-1,Alper Akarsu,Istanbul
+2025-01-04,13:30,Matchweek 18,Sat,Away,W,1,0,Adana Demirspor,60,Léo Duarte,4-1-4-1,5-4-1,Erkan Özdamar,Istanbul
+2025-01-12,19:00,Matchweek 19,Sun,Home,L,1,2,Galatasaray,52,Deniz Turuc,3-1-4-2,4-2-3-1,Atilla Karaoğlan,Istanbul
+2025-01-18,13:30,Matchweek 20,Sat,Home,W,2,0,Rizespor,43,Deniz Turuc,3-1-4-2,4-2-3-1,Oğuzhan Çakir,Istanbul
+2025-01-25,16:00,Matchweek 21,Sat,Away,L,4,5,Alanyaspor,50,Deniz Turuc,3-5-2,4-3-3,Emre Kargın,Istanbul
+2025-02-01,19:00,Matchweek 22,Sat,Home,W,4,0,Samsunspor,44,Ömer Ali Şahiner,3-1-4-2,4-2-3-1,Çağdaş Altay,Istanbul
+2025-02-09,19:00,Matchweek 23,Sun,Away,D,0,0,Antalyaspor,52,Ömer Ali Şahiner,3-1-4-2,4-2-3-1,Zorbay Küçük,Istanbul
+2025-02-15,16:00,Matchweek 24,Sat,Home,L,0,1,BB Bodrumspor,66,Ömer Ali Şahiner,3-1-4-2,4-4-2,Halil Umut Meler,Istanbul
+2025-03-03,20:30,Matchweek 26,Mon,Home,W,1,0,Sivasspor,62,Ömer Ali Şahiner,3-1-4-2,3-5-2,Muhammetali Metoğlu,Istanbul
+2025-03-08,13:30,Matchweek 27,Sat,Away,L,1,3,Kayserispor,61,Léo Duarte,4-1-4-1,4-2-3-1,Ali Şansalan,Istanbul
+2025-03-15,20:30,Matchweek 28,Sat,Home,L,0,3,Trabzonspor,54,Ömer Ali Şahiner,3-4-3,4-2-3-1,Mehmet Türkmen,Istanbul
+2025-03-31,20:00,Matchweek 29,Mon,Away,W,3,1,Eyüpspor,49,Ömer Ali Şahiner,4-2-3-1,4-1-4-1,Arda Kardeşler,Istanbul
+2025-04-05,16:00,Matchweek 30,Sat,Home,W,1,0,Konyaspor,59,Ömer Ali Şahiner,4-3-3,4-2-3-1,Çağdaş Altay,Istanbul
+2025-04-12,19:00,Matchweek 31,Sat,Away,W,2,0,Beşiktaş,45,Ömer Ali Şahiner,4-1-4-1,4-2-3-1,Cihan Aydın,Istanbul
+2025-04-20,13:30,Matchweek 32,Sun,Home,W,2,1,Gaziantep FK,55,Ömer Ali Şahiner,3-5-1-1,4-3-3,Zorbay Küçük,Istanbul
+2025-04-28,20:00,Matchweek 33,Mon,Away,L,1,4,Göztepe,58,Ömer Ali Şahiner,4-3-3,3-4-1-2,Kadir Sağlam,Istanbul
+2025-05-03,19:00,Matchweek 34,Sat,Away,W,4,2,Hatayspor,54,Ömer Ali Şahiner,4-1-4-1,4-2-3-1,Ali Yılmaz,Istanbul
+2025-05-09,20:00,Matchweek 35,Fri,Home,L,1,4,Fenerbahçe,50,Ömer Ali Şahiner,4-1-4-1,4-3-3,Burak Pakkan,Istanbul
+2025-05-18,19:00,Matchweek 36,Sun,Away,W,3,2,Kasımpaşa,45,Léo Duarte,3-5-2,4-1-4-1,Atilla Karaoğlan,Istanbul
+2025-05-25,19:00,Matchweek 37,Sun,Home,L,2,3,Adana Demirspor,72,Deniz Turuc,4-2-3-1,5-3-2,Gürcan Hasova,Istanbul
+2025-05-30,20:00,Matchweek 38,Fri,Away,L,0,2,Galatasaray,41,Ömer Ali Şahiner,3-1-4-2,4-2-3-1,Abdullah Taşkınsoy,Istanbul
